@@ -13,7 +13,7 @@ const CHARACTERS = [
     unlockLabel: 'Unlocked',
     color: '#10b981',
     motion: 'motion-breathe',
-    img: 'assets/chars/aarav.webp'
+    img: 'assets/chars/aarav.webp.png'
   },
   {
     id: 'kavya',
@@ -26,7 +26,7 @@ const CHARACTERS = [
     unlockLabel: '300 XP',
     color: '#06b6d4',
     motion: 'motion-pulse',
-    img: 'assets/chars/kavya.webp'
+    img: 'assets/chars/kavya.webp.png'
   },
   {
     id: 'sutra',
@@ -39,7 +39,7 @@ const CHARACTERS = [
     unlockLabel: '150 Kills',
     color: '#f59e0b',
     motion: 'motion-float',
-    img: 'assets/chars/sutra.webp'
+    img: 'assets/chars/sutra.webp.png'
   },
   {
     id: 'itihas',
@@ -52,7 +52,7 @@ const CHARACTERS = [
     unlockLabel: '20 Drills',
     color: '#f97316',
     motion: 'motion-glow',
-    img: 'assets/chars/itihas.webp'
+    img: 'assets/chars/itihas.webp.png'
   },
   {
     id: 'veer',
@@ -65,7 +65,7 @@ const CHARACTERS = [
     unlockLabel: '2 Wins',
     color: '#3b82f6',
     motion: 'motion-steady',
-    img: 'assets/chars/veer.webp'
+    img: 'assets/chars/veer.webp.png'
   },
   {
     id: 'niti',
@@ -78,7 +78,7 @@ const CHARACTERS = [
     unlockLabel: '5 Best Streak',
     color: '#22d3ee',
     motion: 'motion-pulse',
-    img: 'assets/chars/niti.webp'
+    img: 'assets/chars/niti.webp.png'
   },
   {
     id: 'shabd',
@@ -91,7 +91,7 @@ const CHARACTERS = [
     unlockLabel: '10 Saved Notes',
     color: '#a855f7',
     motion: 'motion-float',
-    img: 'assets/chars/shabd.webp'
+    img: 'assets/chars/shabd.webp.png'
   },
   {
     id: 'kala',
@@ -104,7 +104,7 @@ const CHARACTERS = [
     unlockLabel: '800 XP',
     color: '#14b8a6',
     motion: 'motion-scan',
-    img: 'assets/chars/kala.webp'
+    img: 'assets/chars/kala.webp.png'
   },
   {
     id: 'tark',
@@ -117,7 +117,7 @@ const CHARACTERS = [
     unlockLabel: '3 Wins',
     color: '#ef4444',
     motion: 'motion-breathe',
-    img: 'assets/chars/tark.webp'
+    img: 'assets/chars/tark.webp.png'
   },
   {
     id: 'maharathi',
@@ -130,7 +130,7 @@ const CHARACTERS = [
     unlockLabel: '2000 XP',
     color: '#eab308',
     motion: 'motion-legend',
-    img: 'assets/chars/maharathi.webp'
+    img: 'assets/chars/maharathi.webp.png'
   }
 ];
 
