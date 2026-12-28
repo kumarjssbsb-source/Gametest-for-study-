@@ -5,116 +5,114 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#070b12">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <title>Itihas Arena v2 — Mission 2027 Tactical Edition</title>
+  <title>इतिहास अखाड़ा v2 — मिशन 2027 टैक्टिकल संस्करण</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Portrait Helper Bar (shown cleanly in portrait orientation) -->
-  <div id="rotateBar" class="rotate-bar" role="region" aria-label="Orientation helper">
-    <span class="rotate-msg">📱 Best experience in 16:9 Landscape</span>
-    <button type="button" class="btn-chip btn-gold" data-action="rotate-full">Rotate + Full</button>
+  <!-- पोर्ट्रेट मोड हेल्पर बार -->
+  <div id="rotateBar" class="rotate-bar" role="region" aria-label="स्क्रीन रोटेशन सहायता">
+    <span class="rotate-msg">📱 बेहतरीन अनुभव के लिए फ़ोन को लैंडस्केप (16:9) में घुमाएँ</span>
+    <button type="button" class="btn-chip btn-gold" data-action="rotate-full">रोटेट + फुलस्क्रीन</button>
   </div>
 
-  <!-- Global Director Visual Layers -->
+  <!-- ग्लोबल डायरेक्टर विज़ुअल लेयर्स -->
   <div id="tensionVignette" class="tension-vignette" aria-hidden="true"></div>
   <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
   <div id="skillBanner" class="skill-banner" role="status" aria-live="polite"></div>
   <div id="toastBar" class="toast-bar" role="status" aria-live="polite"></div>
 
   <main id="appShell" class="app-shell">
-    <!-- ==================== STAGE A: TACTICAL LOBBY ==================== -->
-    <section id="screen-lobby" class="screen active" aria-label="Tactical Lobby">
+    <!-- ==================== स्टेज A: टैक्टिकल लॉबी ==================== -->
+    <section id="screen-lobby" class="screen active" aria-label="टैक्टिकल लॉबी">
       <header class="lobby-header">
         <div class="brand-wrap">
-          <div class="brand-badge">IA2</div>
+          <div class="brand-badge">इ2</div>
           <div>
-            <h1 class="brand-title">ITIHAS ARENA <span class="ver-tag">v2</span></h1>
-            <p class="brand-sub" id="lobbySubjectSub">Mission 2027 • Tactical Exam Edition</p>
+            <h1 class="brand-title">इतिहास अखाड़ा <span class="ver-tag">v2</span></h1>
+            <p class="brand-sub" id="lobbySubjectSub">मिशन 2027 • बिहार बोर्ड एवं परीक्षा टैक्टिकल संस्करण</p>
           </div>
         </div>
 
-        <div class="career-strip" id="careerStrip" aria-label="Career Stats">
-          <div class="stat-pill stat-rank" id="statRank">🥉 Bronze</div>
+        <div class="career-strip" id="careerStrip" aria-label="करियर आँकड़े">
+          <div class="stat-pill stat-rank" id="statRank">🥉 ब्रॉन्ज़</div>
           <div class="stat-pill"><span class="k">XP</span><strong id="statXp">0</strong></div>
-          <div class="stat-pill"><span class="k">KILLS</span><strong id="statKills">0</strong></div>
-          <div class="stat-pill"><span class="k">WINS</span><strong id="statWins">0</strong></div>
-          <div class="stat-pill stat-streak" id="statDayStreak">🔥 Day 1</div>
+          <div class="stat-pill"><span class="k">किल्स</span><strong id="statKills">0</strong></div>
+          <div class="stat-pill"><span class="k">जीत</span><strong id="statWins">0</strong></div>
+          <div class="stat-pill stat-streak" id="statDayStreak">🔥 दिन 1</div>
         </div>
 
         <div class="header-actions">
-          <button type="button" class="icon-btn" data-action="open-bounties" title="Daily Bounties" aria-label="Daily Bounties">
-            🎯 <span class="btn-txt">Bounties</span>
+          <button type="button" class="icon-btn" data-action="open-bounties" title="दैनिक लक्ष्य" aria-label="दैनिक लक्ष्य">
+            🎯 <span class="btn-txt">दैनिक लक्ष्य</span>
             <span id="bountyDot" class="notif-dot hidden"></span>
           </button>
-          <button type="button" class="icon-btn" data-action="open-notes" title="Notes Vault" aria-label="Notes Vault">
-            📌 <span class="btn-txt">Notes</span>
+          <button type="button" class="icon-btn" data-action="open-notes" title="नोट्स वॉल्ट" aria-label="नोट्स वॉल्ट">
+            📌 <span class="btn-txt">नोट्स</span>
             <span id="notesCountBadge" class="mini-count">0</span>
           </button>
-          <button type="button" class="icon-btn" id="btnQuickBgm" data-action="toggle-bgm" title="Toggle BGM" aria-label="Toggle BGM">🎵</button>
-          <button type="button" class="icon-btn" data-action="toggle-fullscreen" title="Fullscreen" aria-label="Fullscreen">⛶</button>
-          <button type="button" class="icon-btn" data-action="open-settings" title="Settings" aria-label="Settings">⚙️</button>
+          <button type="button" class="icon-btn" id="btnQuickBgm" data-action="toggle-bgm" title="संगीत चालू/बंद" aria-label="संगीत चालू/बंद">🎵</button>
+          <button type="button" class="icon-btn" data-action="toggle-fullscreen" title="फुलस्क्रीन" aria-label="फुलस्क्रीन">⛶</button>
+          <button type="button" class="icon-btn" data-action="open-settings" title="सेटिंग्स" aria-label="सेटिंग्स">⚙️</button>
         </div>
       </header>
 
       <div class="lobby-grid">
-        <!-- Left Panel: Active Hero Showcase + Achievements -->
+        <!-- बायाँ पैनल: सक्रिय योद्धा कार्ड + उपलब्धियाँ -->
         <aside class="lobby-left">
-          <div class="hero-card" id="lobbyHeroCard">
-            <!-- Populated by game.js -->
-          </div>
+          <div class="hero-card" id="lobbyHeroCard"></div>
           <div class="ach-card">
-            <div class="sec-label">BADGES &amp; CAREER MILESTONES</div>
+            <div class="sec-label">बैज एवं करियर उपलब्धियाँ</div>
             <div class="ach-strip" id="lobbyAchievements"></div>
           </div>
         </aside>
 
-        <!-- Right Panel: Mode, Era, Difficulty, Start -->
+        <!-- दायाँ पैनल: मोड, काल/अध्याय, कठिनाई स्तर और मिशन स्टार्ट -->
         <section class="lobby-right">
           <div class="control-group">
-            <div class="sec-label">SELECT MODE</div>
+            <div class="sec-label">मोड चुनें</div>
             <div class="mode-row" id="modeRow">
               <button type="button" class="mode-btn active" data-action="set-mode" data-mode="br">
                 <span class="m-ic">🪂</span>
-                <span class="m-name">Battle Royale</span>
-                <span class="m-sub">Zone Survival</span>
+                <span class="m-name">बैटल रॉयल (BR)</span>
+                <span class="m-sub">ज़ोन सर्वाइवल</span>
               </button>
               <button type="button" class="mode-btn" data-action="set-mode" data-mode="cs">
                 <span class="m-ic">⚔️</span>
-                <span class="m-name">Clash Squad</span>
-                <span class="m-sub">4v4 + Shop</span>
+                <span class="m-name">क्लैश स्क्वाड (4v4)</span>
+                <span class="m-sub">राउंड + शॉप</span>
               </button>
               <button type="button" class="mode-btn" data-action="set-mode" data-mode="training">
                 <span class="m-ic">🎯</span>
-                <span class="m-name">Training</span>
-                <span class="m-sub">One-Liner Drill</span>
+                <span class="m-name">ट्रेनिंग ग्राउंड</span>
+                <span class="m-sub">वन-लाइनर अभ्यास</span>
               </button>
               <button type="button" class="mode-btn mode-revenge hidden" id="btnRevengeMode" data-action="set-mode" data-mode="revenge">
                 <span class="m-ic">💀</span>
-                <span class="m-name">Revenge Drill</span>
-                <span class="m-sub" id="revengeCountSub">0 Weak Spots</span>
+                <span class="m-name">रिवेंज ड्रिल</span>
+                <span class="m-sub" id="revengeCountSub">0 कमज़ोर सवाल</span>
               </button>
             </div>
           </div>
 
           <div class="control-group">
-            <div class="sec-label">CHAPTER / ERA &amp; MASTERY STARS</div>
+            <div class="sec-label">अध्याय / काल एवं महारत सितारे</div>
             <div class="era-grid" id="eraGrid"></div>
           </div>
 
           <div class="lobby-footer-row">
             <div class="diff-wrap">
-              <div class="sec-label">DIFFICULTY</div>
+              <div class="sec-label">कठिनाई स्तर</div>
               <div class="diff-row" id="diffRow">
-                <button type="button" class="diff-btn active" data-action="set-diff" data-diff="easy">Easy <span>18s</span></button>
-                <button type="button" class="diff-btn" data-action="set-diff" data-diff="pro">Pro <span>12s</span></button>
-                <button type="button" class="diff-btn" data-action="set-diff" data-diff="heroic">Heroic <span>8s</span></button>
+                <button type="button" class="diff-btn active" data-action="set-diff" data-diff="easy">आसान <span>18से.</span></button>
+                <button type="button" class="diff-btn" data-action="set-diff" data-diff="pro">प्रो <span>12से.</span></button>
+                <button type="button" class="diff-btn" data-action="set-diff" data-diff="heroic">हीरोइक <span>8से.</span></button>
               </div>
             </div>
 
             <div class="start-wrap">
-              <div id="ftueChip" class="ftue-chip hidden">⚡ Pehla mission start karo — kahani + combat se yaad pakka!</div>
+              <div id="ftueChip" class="ftue-chip hidden">⚡ पहला मिशन शुरू करें — कहानी और कॉम्बैट से याद पक्का!</div>
               <button type="button" id="btnStartMission" class="btn-start" data-action="start-mission">
-                START MISSION ▸
+                मिशन शुरू करें ▸
               </button>
             </div>
           </div>
@@ -122,109 +120,107 @@
       </div>
     </section>
 
-    <!-- ==================== STAGE B: FIXED MISSION BRIEFING ==================== -->
-    <section id="screen-briefing" class="screen" aria-label="Mission Briefing">
+    <!-- ==================== स्टेज B: मिशन ब्रीफिंग ==================== -->
+    <section id="screen-briefing" class="screen" aria-label="मिशन ब्रीफिंग">
       <div class="cinematic-card brief-card">
         <div class="brief-top">
-          <span class="tag-pill tag-gold" id="briefEraTag">MISSION BRIEFING</span>
-          <button type="button" class="btn-chip" data-action="exit-to-lobby">✕ Lobby</button>
+          <span class="tag-pill tag-gold" id="briefEraTag">मिशन ब्रीफिंग</span>
+          <button type="button" class="btn-chip" data-action="exit-to-lobby">✕ लॉबी</button>
         </div>
 
         <div class="brief-body">
           <div class="brief-avatar-col" id="briefPortrait"></div>
           <div class="brief-info-col">
-            <h2 class="brief-title" id="briefTitle">Operation: Itihas Sangram</h2>
+            <h2 class="brief-title" id="briefTitle">ऑपरेशन: इतिहास संग्राम</h2>
             <div class="brief-purpose-box">
-              <span class="k-label">MISSION KA MAQSAD</span>
+              <span class="k-label">मिशन का मकसद</span>
               <p id="briefPurpose"></p>
             </div>
             <div class="brief-speech-box">
-              <span class="k-label">COMMANDER BRIEFING</span>
+              <span class="k-label">कमांडर ब्रीफिंग</span>
               <p id="briefSpeech"></p>
             </div>
           </div>
         </div>
 
         <div class="cinematic-actions">
-          <button type="button" class="btn-secondary" data-action="brief-replay">🔊 Replay</button>
-          <button type="button" class="btn-secondary" data-action="brief-skip">Skip →</button>
-          <button type="button" class="btn-primary" data-action="brief-to-story">Kahani Sunein ▸</button>
+          <button type="button" class="btn-secondary" data-action="brief-replay">🔊 फिर सुनें</button>
+          <button type="button" class="btn-secondary" data-action="brief-skip">स्किप →</button>
+          <button type="button" class="btn-primary" data-action="brief-to-story">कहानी सुनें ▸</button>
         </div>
       </div>
     </section>
 
-    <!-- ==================== STAGE C: STORY SUMMARY (CALM SUBTITLE) ==================== -->
-    <section id="screen-story" class="screen" aria-label="Chapter Story Summary">
+    <!-- ==================== स्टेज C: कहानी सार (शांत सबटाइटल) ==================== -->
+    <section id="screen-story" class="screen" aria-label="अध्याय कहानी सार">
       <div class="cinematic-card story-card">
         <div class="brief-top">
-          <span class="tag-pill tag-cyan" id="storyEraTag">CHAPTER STORY INTEL</span>
-          <span class="story-hint-txt">Calm sentence-by-sentence narration</span>
+          <span class="tag-pill tag-cyan" id="storyEraTag">अध्याय कहानी सार</span>
+          <span class="story-hint-txt">शांत वाक्य-दर-वाक्य वाचन</span>
         </div>
 
-        <h2 class="story-title" id="storyTitle">Kahani Saar</h2>
+        <h2 class="story-title" id="storyTitle">कहानी सार</h2>
         <div class="story-lines" id="storyLinesContainer" aria-live="polite"></div>
 
         <div class="cinematic-actions">
-          <button type="button" class="btn-secondary" data-action="story-replay">🔊 Replay</button>
-          <button type="button" class="btn-secondary" data-action="exit-to-lobby">Lobby</button>
-          <button type="button" class="btn-primary" data-action="story-to-faceoff">Battle Launch ▸</button>
+          <button type="button" class="btn-secondary" data-action="story-replay">🔊 फिर सुनें</button>
+          <button type="button" class="btn-secondary" data-action="exit-to-lobby">लॉबी</button>
+          <button type="button" class="btn-primary" data-action="story-to-faceoff">मैदान में उतरें ▸</button>
         </div>
       </div>
     </section>
 
-    <!-- ==================== STAGE D1: PRE-BATTLE FACE-OFF ==================== -->
-    <section id="screen-faceoff" class="screen" aria-label="Pre-Battle Face-Off" data-action="skip-faceoff">
+    <!-- ==================== स्टेज D1: प्री-बैटल फेस-ऑफ ==================== -->
+    <section id="screen-faceoff" class="screen" aria-label="प्री-बैटल फेस-ऑफ" data-action="skip-faceoff">
       <div class="faceoff-stage">
-        <div class="faceoff-badge" id="faceoffRoundBadge">BATTLE ROYALE DROP</div>
+        <div class="faceoff-badge" id="faceoffRoundBadge">बैटल रॉयल ड्रॉप</div>
         <div class="faceoff-split">
           <div class="faceoff-side faceoff-left" id="faceoffPlayer"></div>
-          <div class="faceoff-vs">VS</div>
+          <div class="faceoff-vs">बनाम</div>
           <div class="faceoff-side faceoff-right" id="faceoffEnemy"></div>
         </div>
-        <div class="faceoff-skip-hint">Tap anywhere to skip</div>
+        <div class="faceoff-skip-hint">आगे बढ़ने के लिए कहीं भी टैप करें</div>
       </div>
     </section>
 
-    <!-- ==================== STAGE D2: COD-STYLE LAUNCH ==================== -->
-    <section id="screen-launch" class="screen" aria-label="Launch Sequence">
+    <!-- ==================== स्टेज D2: लॉन्च काउंटडाउन ==================== -->
+    <section id="screen-launch" class="screen" aria-label="लॉन्च क्रम">
       <div class="launch-stage">
         <div class="launch-ring"></div>
-        <div class="launch-word" id="launchWord">READY</div>
-        <div class="launch-sub" id="launchSub">Mission lock ho chuka hai...</div>
-        <button type="button" class="btn-chip launch-skip" data-action="skip-launch">Skip ▸</button>
+        <div class="launch-word" id="launchWord">तैयार</div>
+        <div class="launch-sub" id="launchSub">मिशन लॉक हो चुका है...</div>
+        <button type="button" class="btn-chip launch-skip" data-action="skip-launch">स्किप ▸</button>
       </div>
     </section>
 
-    <!-- ==================== STAGE E & F: LIVING BATTLE ARENA ==================== -->
-    <section id="screen-battle" class="screen battle-screen" aria-label="Battle Arena">
-      <!-- Row 1: Compact Top HUD -->
+    <!-- ==================== स्टेज E एवं F: जीवंत बैटल अखाड़ा ==================== -->
+    <section id="screen-battle" class="screen battle-screen" aria-label="बैटल अखाड़ा">
+      <!-- पंक्ति 1: कॉम्पैक्ट टॉप HUD -->
       <header class="battle-hud">
         <div class="hud-left">
-          <span class="hud-mode-tag" id="hudModeTag">BR • ZONE 1</span>
+          <span class="hud-mode-tag" id="hudModeTag">BR • ज़ोन 1</span>
           <div class="bar-group">
             <div class="stat-bar hp-bar"><div class="bar-fill" id="hpFill" style="width:100%"></div><span id="hpText">HP 100</span></div>
             <div class="stat-bar ep-bar"><div class="bar-fill" id="epFill" style="width:0%"></div><span id="epText">EP 0</span></div>
           </div>
-          <span class="vest-badge hidden" id="vestBadge" title="Lvl-2 Vest Active">🛡️</span>
+          <span class="vest-badge hidden" id="vestBadge" title="लेवल-2 वेस्ट सक्रिय">🛡️</span>
         </div>
 
         <div class="hud-center">
-          <div class="timer-pill" id="battleTimer">18s</div>
-          <div class="streak-pill" id="streakPill">x0</div>
+          <div class="timer-pill" id="battleTimer">18से.</div>
+          <div class="streak-pill" id="streakPill">🔥 x0</div>
         </div>
 
         <div class="hud-right">
           <span class="coin-pill" id="hudCoins">🪙 0</span>
           <span class="score-pill" id="hudScore">☠️ 0</span>
-          <button type="button" class="icon-btn mini-btn" data-action="pause-battle" title="Pause" aria-label="Pause Mission">⏸</button>
+          <button type="button" class="icon-btn mini-btn" data-action="pause-battle" title="विराम" aria-label="मिशन रोकें">⏸</button>
         </div>
       </header>
 
-      <!-- Row 2: Living Tactical Combat Stage (SVG Radar + Units + Kill Feed) -->
+      <!-- पंक्ति 2: जीवंत टैक्टिकल कॉम्बैट स्टेज (SVG रडार + यूनिट्स + किल-फ़ीड) -->
       <div class="combat-stage" id="combatStage">
         <div class="kill-feed" id="killFeedTicker" aria-live="polite"></div>
-
-        <!-- CS 4v4 Squad Pips (visible in CS mode) -->
         <div class="cs-pips hidden" id="csPips"></div>
 
         <svg class="arena-svg" viewBox="0 0 640 120" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -235,11 +231,9 @@
               <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
             </linearGradient>
           </defs>
-          <!-- Subtle grid horizon -->
           <line x1="20" y1="100" x2="620" y2="100" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
           <line x1="320" y1="12" x2="320" y2="106" stroke="rgba(6,182,212,0.12)" stroke-dasharray="4 4"/>
 
-          <!-- Center Tactical Radar & Shrinking Zone Ring -->
           <g transform="translate(320,60)">
             <circle r="46" fill="none" stroke="rgba(6,182,212,0.15)" stroke-width="1"/>
             <circle r="28" fill="none" stroke="rgba(6,182,212,0.12)" stroke-width="1"/>
@@ -248,19 +242,15 @@
             <circle r="3" fill="#06b6d4"/>
           </g>
 
-          <!-- Player Combat Silhouette (Left) -->
           <g id="playerUnit" class="unit-player" transform="translate(96,62)">
             <circle r="26" fill="rgba(16,185,129,0.10)" stroke="#10b981" stroke-width="1.5"/>
             <path d="M-8 14 L-5 -4 L5 -4 L8 14 Z M0 -16 A6 6 0 1 1 0 -4 A6 6 0 1 1 0 -16 Z" fill="#10b981"/>
             <rect x="6" y="-5" width="18" height="4" rx="2" fill="#e2e8f0"/>
-            <!-- Muzzle Flash -->
             <polygon id="muzzleFlash" class="muzzle-flash" points="25,-3 38,-10 34,-3 40,2 25,-1" fill="#f59e0b"/>
           </g>
 
-          <!-- Laser Tracer -->
           <line id="laserTracer" class="laser-tracer" x1="128" y1="59" x2="520" y2="59" stroke="url(#laserGrad)" stroke-width="3.5" stroke-linecap="round"/>
 
-          <!-- Enemy Target & Crosshair (Right) -->
           <g id="enemyUnit" class="unit-enemy" transform="translate(544,62)">
             <circle r="26" fill="rgba(239,68,68,0.10)" stroke="#ef4444" stroke-width="1.5"/>
             <path d="M-8 14 L-5 -4 L5 -4 L8 14 Z M0 -16 A6 6 0 1 1 0 -4 A6 6 0 1 1 0 -16 Z" fill="#ef4444"/>
@@ -272,48 +262,45 @@
           </g>
         </svg>
 
-        <!-- Alive / Round Telemetry & Floating Damage Popups -->
-        <div class="stage-telemetry" id="stageTelemetry">24 Alive</div>
+        <div class="stage-telemetry" id="stageTelemetry">24 शेष</div>
         <div class="float-dmg-layer" id="floatDmgLayer" aria-hidden="true"></div>
       </div>
 
-      <!-- Row 3: Rotating Character Host Bar -->
+      <!-- पंक्ति 3: रोटेटिंग कैरेक्टर होस्ट बार -->
       <div class="host-bar">
         <div id="hostPortrait"></div>
         <div class="host-meta">
-          <div class="host-line" id="hostLine">Aarav poochh raha hai:</div>
+          <div class="host-line" id="hostLine">आरव पूछ रहा है:</div>
           <div class="hint-inline hidden" id="hintInline"></div>
         </div>
-        <div class="q-counter" id="qCounter">Q 1/8</div>
+        <div class="q-counter" id="qCounter">प्रश्न 1/8</div>
       </div>
 
-      <!-- Row 4: Question Card -->
+      <!-- पंक्ति 4: प्रश्न कार्ड -->
       <div class="question-box">
         <p id="questionText" class="question-text"></p>
       </div>
 
-      <!-- Row 5: Compact 2x2 Options Grid -->
-      <div class="options-grid" id="optionsGrid" role="group" aria-label="Answer choices">
-        <!-- 4 option buttons rendered by game.js -->
-      </div>
+      <!-- पंक्ति 5: कॉम्पैक्ट 2x2 विकल्प ग्रिड -->
+      <div class="options-grid" id="optionsGrid" role="group" aria-label="उत्तर विकल्प"></div>
 
-      <!-- Row 6: Lifelines & Quick Vault -->
+      <!-- पंक्ति 6: लाइफलाइन्स एवं नोट्स वॉल्ट -->
       <div class="lifelines-bar">
         <button type="button" class="life-btn" id="btn5050" data-action="use-5050">🎯 50-50 <span id="cnt5050">1</span></button>
-        <button type="button" class="life-btn" id="btnHint" data-action="use-hint">💡 Hint <span id="cntHint">1</span></button>
-        <button type="button" class="life-btn" id="btnMedkit" data-action="use-medkit">🩹 Medkit <span id="cntMedkit">1</span></button>
-        <button type="button" class="life-btn" id="btnBattleNotes" data-action="open-notes">📌 Notes Vault</button>
+        <button type="button" class="life-btn" id="btnHint" data-action="use-hint">💡 हिंट <span id="cntHint">1</span></button>
+        <button type="button" class="life-btn" id="btnMedkit" data-action="use-medkit">🩹 मेडकिट <span id="cntMedkit">1</span></button>
+        <button type="button" class="life-btn" id="btnBattleNotes" data-action="open-notes">📌 नोट्स वॉल्ट</button>
       </div>
 
-      <!-- Stage F: Character Reaction, Clap & Smooth Auto-Note Overlay -->
-      <div id="intelNoteOverlay" class="intel-overlay hidden" role="dialog" aria-modal="true" aria-label="Intel Note">
+      <!-- स्टेज F: कैरेक्टर रिएक्शन, ताली एवं ऑटो-नोट ओवरले -->
+      <div id="intelNoteOverlay" class="intel-overlay hidden" role="dialog" aria-modal="true" aria-label="इंटेल नोट">
         <div class="intel-card">
           <div class="intel-head">
             <div id="intelHostPortrait"></div>
             <div class="intel-head-txt">
               <div class="intel-verdict-row">
-                <span class="verdict-badge" id="intelVerdict">HEADSHOT!</span>
-                <span class="intel-delta" id="intelDelta">+35 Coins</span>
+                <span class="verdict-badge" id="intelVerdict">हेडशॉट!</span>
+                <span class="intel-delta" id="intelDelta">+35 कॉइन</span>
               </div>
               <p class="intel-dialogue" id="intelDialogue"></p>
             </div>
@@ -323,33 +310,32 @@
           <div class="intel-note-lines" id="intelNoteLines" aria-live="polite"></div>
 
           <div class="intel-actions">
-            <button type="button" class="btn-secondary" id="btnSaveNote" data-action="toggle-save-note">📌 Save Note</button>
-            <button type="button" class="btn-secondary" id="btnReplayNote" data-action="replay-note">🔊 Replay</button>
-            <button type="button" class="btn-primary" id="btnNextQ" data-action="next-question">NEXT ▸</button>
+            <button type="button" class="btn-secondary" id="btnSaveNote" data-action="toggle-save-note">📌 नोट सेव करें</button>
+            <button type="button" class="btn-secondary" id="btnReplayNote" data-action="replay-note">🔊 फिर सुनें</button>
+            <button type="button" class="btn-primary" id="btnNextQ" data-action="next-question">अगला ▸</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== STAGE G: TRAINING GROUND ==================== -->
-    <section id="screen-training" class="screen" aria-label="Training Ground">
+    <!-- ==================== स्टेज G: ट्रेनिंग ग्राउंड ==================== -->
+    <section id="screen-training" class="screen" aria-label="ट्रेनिंग ग्राउंड">
       <header class="train-header">
         <div class="train-title-wrap">
-          <span class="tag-pill tag-emerald">TRAINING GROUND</span>
+          <span class="tag-pill tag-emerald">ट्रेनिंग ग्राउंड</span>
           <div class="train-era-pills" id="trainEraPills"></div>
         </div>
         <div class="train-stats">
-          <span class="stat-pill">Drills <strong id="trainSessionHits">0</strong></span>
+          <span class="stat-pill">ड्रिल <strong id="trainSessionHits">0</strong></span>
           <span class="stat-pill">XP <strong id="trainSessionXp">+0</strong></span>
-          <button type="button" class="btn-chip" data-action="exit-to-lobby">✕ Lobby</button>
+          <button type="button" class="btn-chip" data-action="exit-to-lobby">✕ लॉबी</button>
         </div>
       </header>
 
       <div class="train-grid">
-        <!-- Left: Shooting Range Target -->
         <div class="range-panel">
-          <div class="range-sub">Tap target to fire • <span id="trainBonusTag">+10 XP</span></div>
-          <button type="button" id="rangeTarget" class="range-target" data-action="training-hit" aria-label="Fire at target for XP">
+          <div class="range-sub">टारगेट पर टैप करें • <span id="trainBonusTag">+10 XP</span></div>
+          <button type="button" id="rangeTarget" class="range-target" data-action="training-hit" aria-label="XP के लिए टारगेट पर निशाना लगाएँ">
             <svg viewBox="0 0 180 180" class="target-svg" aria-hidden="true">
               <circle cx="90" cy="90" r="80" fill="#111827" stroke="#06b6d4" stroke-width="3"/>
               <circle cx="90" cy="90" r="58" fill="#192235" stroke="#f59e0b" stroke-width="3"/>
@@ -360,194 +346,193 @@
             </svg>
             <span class="range-pop" id="rangePop">+10 XP</span>
           </button>
-          <div class="range-counter" id="trainDeckCount">Card 1 / 24</div>
+          <div class="range-counter" id="trainDeckCount">कार्ड 1 / 24</div>
         </div>
 
-        <!-- Right: One-Liner Auto-Voice Deck -->
         <div class="deck-panel">
           <div class="deck-head">
-            <span class="tag-pill tag-gold" id="trainCardEra">ANCIENT</span>
-            <h2 id="trainCardTitle" class="deck-title">Lothal Dockyard</h2>
+            <span class="tag-pill tag-gold" id="trainCardEra">प्राचीन</span>
+            <h2 id="trainCardTitle" class="deck-title">लोथल बंदरगाह</h2>
           </div>
           <div class="story-lines deck-lines" id="trainLinesBox" aria-live="polite"></div>
 
           <div class="deck-controls">
-            <button type="button" class="btn-secondary" data-action="train-prev">◂ Prev</button>
-            <button type="button" class="btn-secondary" data-action="train-replay">🔊 Replay</button>
-            <button type="button" class="btn-gold-solid" data-action="training-hit">🎯 Hit +XP</button>
-            <button type="button" class="btn-primary" data-action="train-next">Next ▸</button>
-            <button type="button" class="btn-chip" id="btnAutoNext" data-action="train-toggle-auto">Auto-Next: OFF</button>
+            <button type="button" class="btn-secondary" data-action="train-prev">◂ पिछला</button>
+            <button type="button" class="btn-secondary" data-action="train-replay">🔊 फिर सुनें</button>
+            <button type="button" class="btn-gold-solid" data-action="training-hit">🎯 हिट +XP</button>
+            <button type="button" class="btn-primary" data-action="train-next">अगला ▸</button>
+            <button type="button" class="btn-chip" id="btnAutoNext" data-action="train-toggle-auto">ऑटो-नेक्स्ट: बंद</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== STAGE H: MATCH RESULT ==================== -->
-    <section id="screen-result" class="screen" aria-label="Match Result">
+    <!-- ==================== स्टेज H: मैच परिणाम ==================== -->
+    <section id="screen-result" class="screen" aria-label="मैच परिणाम">
       <div class="result-card">
-        <div class="res-banner" id="resBanner">BOOYAH! MISSION COMPLETE</div>
+        <div class="res-banner" id="resBanner">🏆 विजय! मिशन सफल</div>
         <div class="res-rankup hidden" id="resRankUp"></div>
 
         <div class="res-kpis">
-          <div class="kpi-box"><span class="k-label" id="resPrimaryLabel">KILLS</span><strong id="resPrimaryVal">0</strong></div>
-          <div class="kpi-box"><span class="k-label">ACCURACY</span><strong id="resAccVal">0%</strong></div>
-          <div class="kpi-box"><span class="k-label">BEST STREAK</span><strong id="resStreakVal">0</strong></div>
-          <div class="kpi-box"><span class="k-label">XP EARNED</span><strong id="resXpVal" class="gold-txt">+0</strong></div>
+          <div class="kpi-box"><span class="k-label" id="resPrimaryLabel">किल्स</span><strong id="resPrimaryVal">0</strong></div>
+          <div class="kpi-box"><span class="k-label">सटीकता</span><strong id="resAccVal">0%</strong></div>
+          <div class="kpi-box"><span class="k-label">बेस्ट स्ट्रीक</span><strong id="resStreakVal">0</strong></div>
+          <div class="kpi-box"><span class="k-label">अर्जित XP</span><strong id="resXpVal" class="gold-txt">+0</strong></div>
         </div>
 
         <div class="res-breakdown" id="resXpBreakdown"></div>
 
         <div class="cinematic-actions">
-          <button type="button" class="btn-secondary" data-action="exit-to-lobby">Lobby</button>
-          <button type="button" class="btn-secondary hidden" id="btnResultRevenge" data-action="start-revenge-now">💀 Revenge Drill</button>
-          <button type="button" class="btn-primary" data-action="replay-mission">Play Again ▸</button>
+          <button type="button" class="btn-secondary" data-action="exit-to-lobby">लॉबी</button>
+          <button type="button" class="btn-secondary hidden" id="btnResultRevenge" data-action="start-revenge-now">💀 रिवेंज ड्रिल</button>
+          <button type="button" class="btn-primary" data-action="replay-mission">फिर से खेलें ▸</button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ==================== MODAL: CS TACTICAL SHOP ==================== -->
-  <div id="modal-shop" class="modal hidden" role="dialog" aria-modal="true" aria-label="Clash Squad Tactical Shop">
+  <!-- ==================== मोडल: क्लैश स्क्वाड शॉप ==================== -->
+  <div id="modal-shop" class="modal hidden" role="dialog" aria-modal="true" aria-label="क्लैश स्क्वाड टैक्टिकल शॉप">
     <div class="modal-box shop-box">
       <div class="modal-head">
         <div>
-          <h3>⚔️ CS TACTICAL SHOP</h3>
-          <p class="modal-sub" id="shopRoundSub">Round 1 Complete • Buy upgrades before next drop</p>
+          <h3>⚔️ टैक्टिकल शॉप</h3>
+          <p class="modal-sub" id="shopRoundSub">राउंड पूरा हुआ • अगले राउंड से पहले अपग्रेड खरीदें</p>
         </div>
         <span class="coin-pill" id="shopCoins">🪙 0</span>
       </div>
       <div class="shop-grid" id="shopGrid"></div>
       <div class="modal-foot">
-        <button type="button" class="btn-primary" data-action="shop-continue">Next Round ▸</button>
+        <button type="button" class="btn-primary" data-action="shop-continue">अगला राउंड ▸</button>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: CHARACTER UNLOCK CELEBRATION ==================== -->
-  <div id="modal-unlock" class="modal hidden" role="dialog" aria-modal="true" aria-label="New Character Unlocked">
+  <!-- ==================== मोडल: नया कैरेक्टर अनलॉक उत्सव ==================== -->
+  <div id="modal-unlock" class="modal hidden" role="dialog" aria-modal="true" aria-label="नया योद्धा अनलॉक">
     <div class="modal-box unlock-box">
-      <div class="unlock-tag">✨ NEW CHARACTER UNLOCKED! ✨</div>
+      <div class="unlock-tag">✨ नया योद्धा अनलॉक हुआ! ✨</div>
       <div id="unlockPortraitWrap" class="unlock-portrait-wrap"></div>
-      <h2 id="unlockName" class="unlock-name">Kavya</h2>
+      <h2 id="unlockName" class="unlock-name">काव्या</h2>
       <p id="unlockRole" class="unlock-role"></p>
       <div id="unlockSkill" class="unlock-skill-pill"></div>
       <div class="cinematic-actions">
-        <button type="button" class="btn-secondary" data-action="unlock-continue">Continue</button>
-        <button type="button" class="btn-gold-solid" id="btnEquipUnlocked" data-action="unlock-equip">Equip Now ⚡</button>
+        <button type="button" class="btn-secondary" data-action="unlock-continue">आगे बढ़ें</button>
+        <button type="button" class="btn-gold-solid" id="btnEquipUnlocked" data-action="unlock-equip">अभी चुनें ⚡</button>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: HERO ROSTER ==================== -->
-  <div id="modal-heroes" class="modal hidden" role="dialog" aria-modal="true" aria-label="Characters Roster">
+  <!-- ==================== मोडल: 10 योद्धाओं का रोस्टर ==================== -->
+  <div id="modal-heroes" class="modal hidden" role="dialog" aria-modal="true" aria-label="योद्धा रोस्टर">
     <div class="modal-box wide-box">
       <div class="modal-head">
-        <h3>🛡️ SCHOLAR-WARRIOR ROSTER (10 HEROES)</h3>
-        <button type="button" class="btn-chip" data-action="close-modal">✕ Close</button>
+        <h3>🛡️ विद्वान-योद्धा रोस्टर (10 कैरेक्टर)</h3>
+        <button type="button" class="btn-chip" data-action="close-modal">✕ बंद करें</button>
       </div>
       <div class="heroes-grid" id="heroesGrid"></div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: DAILY BOUNTIES ==================== -->
-  <div id="modal-bounties" class="modal hidden" role="dialog" aria-modal="true" aria-label="Daily Bounties">
+  <!-- ==================== मोडल: दैनिक लक्ष्य ==================== -->
+  <div id="modal-bounties" class="modal hidden" role="dialog" aria-modal="true" aria-label="दैनिक लक्ष्य">
     <div class="modal-box">
       <div class="modal-head">
         <div>
-          <h3>🎯 DAILY BOUNTIES</h3>
-          <p class="modal-sub" id="bountyDateLabel">Today's 3 Mini-Goals</p>
+          <h3>🎯 दैनिक लक्ष्य (बाउंटी)</h3>
+          <p class="modal-sub" id="bountyDateLabel">आज के 3 छोटे लक्ष्य</p>
         </div>
-        <button type="button" class="btn-chip" data-action="close-modal">✕ Close</button>
+        <button type="button" class="btn-chip" data-action="close-modal">✕ बंद करें</button>
       </div>
       <div class="bounty-list" id="bountyList"></div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: NOTES VAULT ==================== -->
-  <div id="modal-notes" class="modal hidden" role="dialog" aria-modal="true" aria-label="Notes Vault">
+  <!-- ==================== मोडल: नोट्स वॉल्ट ==================== -->
+  <div id="modal-notes" class="modal hidden" role="dialog" aria-modal="true" aria-label="नोट्स वॉल्ट">
     <div class="modal-box wide-box">
       <div class="modal-head">
-        <h3>📌 SAVED NOTES VAULT</h3>
-        <button type="button" class="btn-chip" data-action="close-modal">✕ Close</button>
+        <h3>📌 सेव किए गए नोट्स वॉल्ट</h3>
+        <button type="button" class="btn-chip" data-action="close-modal">✕ बंद करें</button>
       </div>
       <div class="notes-list" id="notesList"></div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: SETTINGS & BACKUP ==================== -->
-  <div id="modal-settings" class="modal hidden" role="dialog" aria-modal="true" aria-label="Game Settings">
+  <!-- ==================== मोडल: सेटिंग्स एवं बैकअप ==================== -->
+  <div id="modal-settings" class="modal hidden" role="dialog" aria-modal="true" aria-label="गेम सेटिंग्स">
     <div class="modal-box wide-box">
       <div class="modal-head">
-        <h3>⚙️ AUDIO, GFX &amp; DATA SETTINGS</h3>
-        <button type="button" class="btn-chip" data-action="close-modal">✕ Close</button>
+        <h3>⚙️ ऑडियो, ग्राफिक्स एवं डेटा सेटिंग्स</h3>
+        <button type="button" class="btn-chip" data-action="close-modal">✕ बंद करें</button>
       </div>
 
       <div class="settings-grid">
         <div class="set-group">
-          <div class="sec-label">3-LAYER AUDIO MIXER</div>
+          <div class="sec-label">3-लेयर ऑडियो मिक्सर</div>
           <label class="set-row">
-            <span>🔊 Voice Narration (Priority)</span>
+            <span>🔊 आवाज़ वाचन (प्राथमिकता)</span>
             <input type="checkbox" id="setVoiceOn">
           </label>
-          <input type="range" id="setVoiceVol" min="0.2" max="1" step="0.05" aria-label="Voice volume">
+          <input type="range" id="setVoiceVol" min="0.2" max="1" step="0.05" aria-label="आवाज़ वॉल्यूम">
 
           <label class="set-row">
-            <span>💥 Combat SFX</span>
+            <span>💥 कॉम्बैट ध्वनि (SFX)</span>
             <input type="checkbox" id="setSfxOn">
           </label>
-          <input type="range" id="setSfxVol" min="0.1" max="1" step="0.05" aria-label="SFX volume">
+          <input type="range" id="setSfxVol" min="0.1" max="1" step="0.05" aria-label="ध्वनि वॉल्यूम">
 
           <label class="set-row">
-            <span>🎵 Adaptive BGM</span>
+            <span>🎵 बैकग्राउंड संगीत (BGM)</span>
             <input type="checkbox" id="setBgmOn">
           </label>
-          <input type="range" id="setBgmVol" min="0.05" max="1" step="0.05" aria-label="BGM volume">
+          <input type="range" id="setBgmVol" min="0.05" max="1" step="0.05" aria-label="संगीत वॉल्यूम">
         </div>
 
         <div class="set-group">
-          <div class="sec-label">PERFORMANCE &amp; FEEDBACK</div>
+          <div class="sec-label">परफॉर्मेंस एवं फ़ीडबैक</div>
           <label class="set-row">
-            <span>⚡ Lite GFX (60 FPS Budget Mode)</span>
+            <span>⚡ लाइट ग्राफिक्स (60 FPS बजट मोड)</span>
             <input type="checkbox" id="setLiteGfx">
           </label>
           <label class="set-row">
-            <span>📳 Screen Shake</span>
+            <span>📳 स्क्रीन शेक</span>
             <input type="checkbox" id="setShakeOn">
           </label>
           <label class="set-row">
-            <span>📲 Android Haptics</span>
+            <span>📲 मोबाइल वाइब्रेशन (हैप्टिक्स)</span>
             <input type="checkbox" id="setHapticsOn">
           </label>
           <label class="set-row">
-            <span>🎙️ Hybrid Custom MP3 Hook</span>
+            <span>🎙️ कस्टम MP3 वॉयस हुक</span>
             <input type="checkbox" id="setHybridAudio">
           </label>
 
-          <div class="sec-label" style="margin-top:8px">SAVE BACKUP (LOCALSTORAGE SAFE)</div>
+          <div class="sec-label" style="margin-top:8px">प्रगति बैकअप (लोकल स्टोरेज)</div>
           <div class="backup-row">
-            <button type="button" class="btn-secondary" data-action="export-save">⬇ Export JSON</button>
-            <button type="button" class="btn-secondary" data-action="trigger-import">⬆ Import JSON</button>
+            <button type="button" class="btn-secondary" data-action="export-save">⬇ बैकअप डाउनलोड</button>
+            <button type="button" class="btn-secondary" data-action="trigger-import">⬆ बैकअप लोड</button>
             <input type="file" id="importFileInput" accept="application/json,.json" class="hidden">
-            <button type="button" class="btn-danger" data-action="reset-save">Reset</button>
+            <button type="button" class="btn-danger" data-action="reset-save">रीसेट</button>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: AUTO-PAUSE ==================== -->
-  <div id="modal-pause" class="modal hidden" role="dialog" aria-modal="true" aria-label="Mission Paused">
+  <!-- ==================== मोडल: ऑटो-पॉज़ ==================== -->
+  <div id="modal-pause" class="modal hidden" role="dialog" aria-modal="true" aria-label="मिशन विराम">
     <div class="modal-box pause-box">
-      <h3>⏸ MISSION PAUSED</h3>
-      <p class="modal-sub">Timer, BGM aur Voice safely hold par hain.</p>
+      <h3>⏸ मिशन रुका हुआ है</h3>
+      <p class="modal-sub">टाइमर, संगीत और आवाज़ सुरक्षित रूप से रोके गए हैं।</p>
       <div class="cinematic-actions">
-        <button type="button" class="btn-secondary" data-action="exit-to-lobby">Exit to Lobby</button>
-        <button type="button" class="btn-primary" data-action="resume-battle">Resume Mission ▸</button>
+        <button type="button" class="btn-secondary" data-action="exit-to-lobby">लॉबी में जाएँ</button>
+        <button type="button" class="btn-primary" data-action="resume-battle">मिशन जारी रखें ▸</button>
       </div>
     </div>
   </div>
 
-  <!-- Modular Script Load Order -->
+  <!-- मॉड्यूलर स्क्रिप्ट लोड क्रम -->
   <script src="data.js"></script>
   <script src="characters.js"></script>
   <script src="audio.js"></script>

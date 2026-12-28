@@ -1,6 +1,6 @@
 /* ==========================================================================
-   ITIHAS ARENA v2 — 10 ORIGINAL SCHOLAR-WARRIOR CHARACTERS
-   Exact asset paths (.webp.png) with graceful glowing initial-badge fallback.
+   इतिहास अखाड़ा v2 — 10 मौलिक विद्वान-योद्धा कैरेक्टर (शुद्ध हिंदी देवनागरी)
+   सटीक एसेट पाथ (.webp.png) और मिसिंग इमेज पर चमकता अक्षर बैज फ़ॉलबैक।
    ========================================================================== */
 
 (function () {
@@ -9,387 +9,387 @@
   const CHARACTERS = [
     {
       id: 'aarav',
-      name: 'Aarav',
+      name: 'आरव',
       gender: 'M',
-      role: 'Starter • Balanced Vanguard',
+      role: 'स्टार्टर • संतुलित योद्धा',
       skillKey: 'coin_boost',
-      skillTitle: 'Tactical Yield',
-      skillDesc: '+10% Coins har sahi hit par',
+      skillTitle: 'रणनीतिक लाभ',
+      skillDesc: 'हर सही उत्तर पर +10% अतिरिक्त कॉइन',
       accent: '#f59e0b',
-      initial: 'AA',
+      initial: 'आ',
       img: 'assets/chars/aarav.webp.png',
-      unlock: { type: 'free', value: 0, label: 'Free Starter' },
+      unlock: { type: 'free', value: 0, label: 'निःशुल्क स्टार्टर' },
       askOpeners: [
-        'Aarav poochh raha hai — target lock karo:',
-        'Aarav ne radar par naya sawal pakda hai:',
-        'Aarav ready hai, is sawal ka sahi jawab do:',
-        'Aarav bol raha hai — shaant dimaag se chuno:'
+        'आरव पूछ रहा है — लक्ष्य लॉक करो:',
+        'आरव ने रडार पर नया सवाल पकड़ा है:',
+        'आरव तैयार है, इस सवाल का सही उत्तर दो:',
+        'आरव बोल रहा है — शांत दिमाग से चुनो:'
       ],
       praiseLines: [
-        'Shabash! Ekdum clean hit tha.',
-        'Bahut badhiya! Isi tarah focus bana kar rakho.',
-        'Sahi nishana! Agle target ke liye ready raho.',
-        'Solid answer! Mission bilkul track par hai.'
+        'शाबाश! एकदम सटीक निशाना था।',
+        'बहुत बढ़िया! इसी तरह एकाग्रता बनाए रखो।',
+        'सही उत्तर! अगले लक्ष्य के लिए तैयार रहो।',
+        'शानदार जवाब! मिशन बिल्कुल सही रास्ते पर है।'
       ],
       headshotLines: [
-        'HEADSHOT! Kya zabardast speed aur accuracy thi!',
-        'Direct headshot! Exam hall me bhi yahi tezi chahiye!',
-        'Boom! Ekdum bullet-fast headshot mara tumne!',
-        'Lajawab headshot! Rival squad hil gaya!'
+        'हेडशॉट! क्या ज़बरदस्त रफ़्तार और सटीकता थी!',
+        'सीधा हेडशॉट! परीक्षा हॉल में भी यही तेज़ी चाहिए!',
+        'धमाकेदार! गोली जैसी तेज़ रफ़्तार से हेडशॉट मारा!',
+        'लाजवाब हेडशॉट! विरोधी दस्ता हिल गया!'
       ],
       missLines: [
-        'Koi baat nahi, niche ka note dhyan se padho — agli baar pakka sahi hoga.',
-        'Halka sa miss ho gaya! Is point ko Revenge list me lock kar liya hai.',
-        'Ghabrao mat, asli yoddha galti se hi tez banta hai.',
-        'Close tha! Ab is fact ko dimaag me hamesha ke liye baitha lo.'
+        'कोई बात नहीं, नीचे का नोट ध्यान से पढ़ो — अगली बार पक्का सही होगा।',
+        'हल्का-सा चूक गए! इस बिंदु को रिवेंज सूची में लॉक कर लिया है।',
+        'घबराओ मत, असली योद्धा गलती से ही तेज़ बनता है।',
+        'करीब थे! अब इस तथ्य को दिमाग में हमेशा के लिए बैठा लो।'
       ],
-      unlockLine: 'Aarav squad lead karne ke liye taiyaar hai!'
+      unlockLine: 'आरव स्क्वाड का नेतृत्व करने के लिए तैयार है!'
     },
     {
       id: 'kavya',
-      name: 'Kavya',
+      name: 'काव्या',
       gender: 'F',
-      role: 'Objective Sniper • MCQ Master',
+      role: 'वस्तुनिष्ठ स्नाइपर • MCQ मास्टर',
       skillKey: 'extra_5050',
-      skillTitle: 'Precision Scope',
-      skillDesc: '+1 extra 50-50 lifeline har match me',
+      skillTitle: 'प्रिसीजन स्कोप',
+      skillDesc: 'हर मैच में +1 अतिरिक्त 50-50 लाइफलाइन',
       accent: '#06b6d4',
-      initial: 'KV',
+      initial: 'का',
       img: 'assets/chars/kavya.webp.png',
       unlock: { type: 'xp', value: 300, label: '300 XP' },
       askOpeners: [
-        'Kavya poochh rahi hai — scope set hai:',
-        'Kavya ka sniper MCQ target samne hai:',
-        'Kavya poochh rahi hai — galat options hatao aur chuno:',
-        'Kavya ne precision sawal lock kiya hai:'
+        'काव्या पूछ रही है — स्कोप सेट है:',
+        'काव्या का स्नाइपर वस्तुनिष्ठ सवाल सामने है:',
+        'काव्या पूछ रही है — गलत विकल्प हटाओ और सही चुनो:',
+        'काव्या ने सटीक प्रश्न लॉक किया है:'
       ],
       praiseLines: [
-        'Perfect shot! Tumhari clarity kamal ki hai.',
-        'Bahut sundar jawab! Ekdum textbook precision.',
-        'Sahi pakda! Isi confidence ke saath aage badho.',
-        'Brilliant! Ek aur MCQ tumhari jeb me.'
+        'परफेक्ट शॉट! तुम्हारी स्पष्टता कमाल की है।',
+        'बहुत सुंदर जवाब! एकदम किताब जैसी सटीकता।',
+        'सही पकड़ा! इसी आत्मविश्वास के साथ आगे बढ़ो।',
+        'बेहतरीन! एक और महत्वपूर्ण सवाल तुम्हारी मुट्ठी में।'
       ],
       headshotLines: [
-        'SNIPER HEADSHOT! Palk jhapkte hi target dher!',
-        'Kya baat hai! Pure 100% sniper accuracy!',
-        'Direct bullseye headshot! Tum unstoppable lag rahe ho!',
-        'Superfast headshot! Objective exam tumhara hai!'
+        'स्नाइपर हेडशॉट! पलक झपकते ही लक्ष्य ढेर!',
+        'क्या बात है! पूरे सौ प्रतिशत स्नाइपर सटीकता!',
+        'सीधा बुल्सआई हेडशॉट! तुम अजेय लग रहे हो!',
+        'सुपरफ़ास्ट हेडशॉट! ऑब्जेक्टिव परीक्षा तुम्हारी है!'
       ],
       missLines: [
-        'Koi baat nahi, options me thoda trap tha. Note suno aur lock karo.',
-        'Miss ho gaya, par ab yeh trap tumhe kabhi nahi fasa payega.',
-        'Relax! Har galat MCQ ek naya weapon ban jata hai.',
-        'Thoda sa chook gaye — chalo note se isko crystal-clear karte hain.'
+        'कोई बात नहीं, विकल्पों में थोड़ा जाल था। नोट सुनो और पक्का करो।',
+        'चूक हो गई, पर अब यह सवाल तुम्हें कभी नहीं फँसा पाएगा।',
+        'शांत रहो! हर गलत सवाल एक नया हथियार बन जाता है।',
+        'थोड़ा-सा चूक गए — चलो नोट से इसे एकदम स्पष्ट करते हैं।'
       ],
-      unlockLine: 'Kavya unlock ho chuki hai! Ab har match me extra 50-50 scope milega.'
+      unlockLine: 'काव्या अनलॉक हो चुकी है! अब हर मैच में अतिरिक्त 50-50 स्कोप मिलेगा।'
     },
     {
       id: 'sutra',
-      name: 'Sutra',
+      name: 'सूत्र',
       gender: 'M',
-      role: 'Formula Alchemist • Time Control',
+      role: 'फॉर्मूला कीमियागर • समय नियंत्रक',
       skillKey: 'extra_time',
-      skillTitle: 'Chrono Field',
-      skillDesc: '+4s extra timer har sawal par',
+      skillTitle: 'समय कवच',
+      skillDesc: 'हर सवाल पर +4 सेकंड अतिरिक्त समय',
       accent: '#8b5cf6',
-      initial: 'SU',
+      initial: 'सू',
       img: 'assets/chars/sutra.webp.png',
-      unlock: { type: 'kills', value: 150, label: '150 Kills' },
+      unlock: { type: 'kills', value: 150, label: '150 किल्स' },
       askOpeners: [
-        'Sutra poochh raha hai — waqt tumhare haath me hai:',
-        'Sutra ne chrono-clock set ki hai, jawab do:',
-        'Sutra poochh raha hai — logic lagao aur chuno:',
-        'Sutra ka agla formula-level sawal:'
+        'सूत्र पूछ रहा है — समय तुम्हारे हाथ में है:',
+        'सूत्र ने समय-घड़ी सेट की है, उत्तर दो:',
+        'सूत्र पूछ रहा है — तर्क लगाओ और सही चुनो:',
+        'सूत्र का अगला रणनीतिक सवाल:'
       ],
       praiseLines: [
-        'Ekdum sateek! Samay aur gyan dono ka sahi istemal.',
-        'Bahut khoob! Tumhara logic bilkul clean chal raha hai.',
-        'Sahi jawab! Chrono flow tootne mat dena.',
-        'Shandar! Isi rhythm me exam clear hoga.'
+        'एकदम सटीक! समय और ज्ञान दोनों का सही उपयोग।',
+        'बहुत खूब! तुम्हारा तर्क बिल्कुल साफ़ चल रहा है।',
+        'सही उत्तर! इसी लय को टूटने मत देना।',
+        'शानदार! इसी गति से परीक्षा में टॉप करोगे।'
       ],
       headshotLines: [
-        'TIME-FREEZE HEADSHOT! Timer ko hilne ka mauka bhi nahi diya!',
-        'Zabardast! Itni tez calculation aur recall!',
-        'Instant headshot! Samay bhi tumhari raftaar ke aage jhuk gaya!',
-        'Blazing headshot! Perfect timing!'
+        'टाइम-फ़्रीज़ हेडशॉट! टाइमर को हिलने का मौका भी नहीं दिया!',
+        'ज़बरदस्त! इतनी तेज़ स्मरण शक्ति और सटीकता!',
+        'तुरंत हेडशॉट! समय भी तुम्हारी रफ़्तार के आगे झुक गया!',
+        'धमाकेदार हेडशॉट! एकदम सही टाइमिंग!'
       ],
       missLines: [
-        'Koi baat nahi, waqt le kar note samajh lo — concept pakka ho jayega.',
-        'Thoda slip ho gaya! Agli baar is sawal par pakka headshot hoga.',
-        'Galti record ho gayi hai — Revenge Drill me iska hisab barabar karna.',
-        'Shaant raho, note sunte hi poori kahani clear ho jayegi.'
+        'कोई बात नहीं, समय लेकर नोट समझ लो — अवधारणा पक्की हो जाएगी।',
+        'थोड़ा फिसल गए! अगली बार इस सवाल पर पक्का हेडशॉट होगा।',
+        'गलती दर्ज हो गई है — रिवेंज ड्रिल में इसका हिसाब बराबर करना।',
+        'शांत रहो, नोट सुनते ही पूरी कहानी स्पष्ट हो जाएगी।'
       ],
-      unlockLine: 'Sutra unlock ho gaya hai! Ab har sawal par chaar second extra milenge.'
+      unlockLine: 'सूत्र अनलॉक हो गया है! अब हर सवाल पर चार सेकंड अतिरिक्त मिलेंगे।'
     },
     {
       id: 'itihas',
-      name: 'Itihas',
+      name: 'इतिहास',
       gender: 'M',
-      role: 'History Tactician • Year Hint',
+      role: 'इतिहास रणनीतिकार • वर्ष संकेत',
       skillKey: 'q1_hint',
-      skillTitle: 'Archive Intel',
-      skillDesc: 'Q1 par auto free Hint unlock',
+      skillTitle: 'अभिलेख संकेत',
+      skillDesc: 'पहले सवाल पर स्वतः निःशुल्क हिंट अनलॉक',
       accent: '#eab308',
-      initial: 'IT',
+      initial: 'इ',
       img: 'assets/chars/itihas.webp.png',
-      unlock: { type: 'drills', value: 20, label: '20 Drills' },
+      unlock: { type: 'drills', value: 20, label: '20 ड्रिल' },
       askOpeners: [
-        'Itihas poochh raha hai — purane abhilekh kholo:',
-        'Itihas ne gupt archive se sawal nikala hai:',
-        'Itihas poochh raha hai — yug aur tarikh pehchano:',
-        'Itihas ka tactical chronicle sawal:'
+        'इतिहास पूछ रहा है — पुराने अभिलेख खोलो:',
+        'इतिहास ने गुप्त संग्रह से सवाल निकाला है:',
+        'इतिहास पूछ रहा है — युग और तारीख पहचानो:',
+        'इतिहास का विशेष कालक्रम प्रश्न:'
       ],
       praiseLines: [
-        'Wah! Itihas ki gehri samajh dikh rahi hai.',
-        'Sahi pehchana! Tarikh aur ghatna dono pakke hain.',
-        'Ekdum darust! Abhilekh me tumhari jeet darj hui.',
-        'Bahut badhiya! Aise hi itihas par raaj karo.'
+        'वाह! इतिहास की गहरी समझ दिख रही है।',
+        'सही पहचाना! तारीख और घटना दोनों पक्के हैं।',
+        'एकदम दुरुस्त! अभिलेखों में तुम्हारी जीत दर्ज हुई।',
+        'बहुत बढ़िया! ऐसे ही इतिहास पर राज करो।'
       ],
       headshotLines: [
-        'HISTORIC HEADSHOT! Yeh shot itihas ke pannon me likha jayega!',
-        'Adbhut headshot! Ek pal me sahi yug pakad liya!',
-        'Master Tactician headshot! Koi shak nahi!',
-        'Shandar! Itni tez smriti shakti kamaal hai!'
+        'ऐतिहासिक हेडशॉट! यह शॉट इतिहास के पन्नों में लिखा जाएगा!',
+        'अद्भुत हेडशॉट! एक पल में सही युग पकड़ लिया!',
+        'मास्टर रणनीतिकार हेडशॉट! कोई संदेह नहीं!',
+        'शानदार! इतनी तेज़ स्मृति शक्ति कमाल की है!'
       ],
       missLines: [
-        'Koi chinta nahi — itihas kahani se yaad hota hai, note dhyan se suno.',
-        'Yeh tarikh thodi uljhan wali thi, ab hamesha yaad rahegi.',
-        'Har haar me ek sabak chhupa hota hai — chalo Intel Note dekhte hain.',
-        'Abhi miss hua, par exam me yahi sawal tumhara plus point banega.'
+        'कोई चिंता नहीं — इतिहास कहानी से याद होता है, नोट ध्यान से सुनो।',
+        'यह तारीख थोड़ी उलझन वाली थी, अब हमेशा याद रहेगी।',
+        'हर हार में एक सबक छिपा होता है — चलो इंटेल नोट देखते हैं।',
+        'अभी चूक हुई, पर परीक्षा में यही सवाल तुम्हारा मज़बूत पक्ष बनेगा।'
       ],
-      unlockLine: 'Itihas unlock ho gaya hai! Ab har mission ke pehle sawal par muft intel hint milega.'
+      unlockLine: 'इतिहास अनलॉक हो गया है! अब हर मिशन के पहले सवाल पर मुफ्त संकेत मिलेगा।'
     },
     {
       id: 'veer',
-      name: 'Veer',
+      name: 'वीर',
       gender: 'M',
-      role: 'Long-Answer Guardian • Shield Tank',
+      role: 'दीर्घ-उत्तर रक्षक • शील्ड टैंक',
       skillKey: 'dmg_cap',
-      skillTitle: 'Iron Aegis',
-      skillDesc: 'BR me wrong damage max -20 HP cap',
+      skillTitle: 'लौह कवच',
+      skillDesc: 'BR में गलत उत्तर का डैमेज अधिकतम -20 HP सीमित',
       accent: '#10b981',
-      initial: 'VR',
+      initial: 'वी',
       img: 'assets/chars/veer.webp.png',
-      unlock: { type: 'wins', value: 2, label: '2 Wins' },
+      unlock: { type: 'wins', value: 2, label: '2 जीत' },
       askOpeners: [
-        'Veer poochh raha hai — dhaal uthao aur jawab do:',
-        'Veer morche par khada hai, agla sawal lo:',
-        'Veer poochh raha hai — himmat aur dhyan se chuno:',
-        'Veer ka frontline combat sawal:'
+        'वीर पूछ रहा है — ढाल उठाओ और उत्तर दो:',
+        'वीर मोर्चे पर खड़ा है, अगला सवाल लो:',
+        'वीर पूछ रहा है — हिम्मत और ध्यान से चुनो:',
+        'वीर का फ्रंटलाइन कॉम्बैट सवाल:'
       ],
       praiseLines: [
-        'Dumdaar jawab! Frontline bilkul mazboot hai.',
-        'Shabash yoddha! Dushman ko peeche dhakel diya.',
-        'Badiya! Isi josh ke saath aakhiri zone tak jao.',
-        'Solid hit! Tumhara defense aur attack dono top hain.'
+        'दमदार जवाब! मोर्चा बिल्कुल मज़बूत है।',
+        'शाबाश योद्धा! दुश्मन को पीछे धकेल दिया।',
+        'बढ़िया! इसी जोश के साथ अंतिम ज़ोन तक जाओ।',
+        'सटीक वार! तुम्हारा बचाव और आक्रमण दोनों श्रेष्ठ हैं।'
       ],
       headshotLines: [
-        'THUNDER HEADSHOT! Ek hi waar me morcha fateh!',
-        'Kamaal ka power headshot! Aise hi chhaa jao!',
-        'Zabardast! Dushman ki shield toot gayi!',
-        'Veer style headshot! Pure josh ke saath!'
+        'वज्र हेडशॉट! एक ही वार में मोर्चा फ़तह!',
+        'कमाल का पावर हेडशॉट! ऐसे ही छा जाओ!',
+        'ज़बरदस्त! दुश्मन की ढाल टूट गई!',
+        'वीर स्टाइल हेडशॉट! पूरे जोश के साथ!'
       ],
       missLines: [
-        'Chot lagi par himmat mat haaro! Note padho aur jhat se wapas utho.',
-        'Shield ne kaafi jhatka rok liya — ab sahi fact lock karo.',
-        'Maidaan me girkar uthna hi asli veerta hai.',
-        'Koi baat nahi, agle sawal par poora badla lena!'
+        'चोट लगी पर हिम्मत मत हारो! नोट पढ़ो और तुरंत वापस उठो।',
+        'कवच ने काफ़ी झटका रोक लिया — अब सही तथ्य लॉक करो।',
+        'मैदान में गिरकर उठना ही असली वीरता है।',
+        'कोई बात नहीं, अगले सवाल पर पूरा बदला लेना!'
       ],
-      unlockLine: 'Veer unlock ho gaya hai! Ab Battle Royale me tumhari suraksha aur mazboot hogi.'
+      unlockLine: 'वीर अनलॉक हो गया है! अब बैटल रॉयल में तुम्हारी सुरक्षा और मज़बूत होगी।'
     },
     {
       id: 'niti',
-      name: 'Niti',
+      name: 'नीति',
       gender: 'F',
-      role: 'Polity Strategist • Double Coin',
+      role: 'राजनीति रणनीतिकार • डबल कॉइन',
       skillKey: 'headshot_2x_coin',
-      skillTitle: 'Golden Mandate',
-      skillDesc: 'Headshot par 2x Coins bonus',
+      skillTitle: 'स्वर्ण जनादेश',
+      skillDesc: 'हेडशॉट पर दोगुने (2x) कॉइन बोनस',
       accent: '#ec4899',
-      initial: 'NI',
+      initial: 'नी',
       img: 'assets/chars/niti.webp.png',
-      unlock: { type: 'streak', value: 5, label: '5 Best Streak' },
+      unlock: { type: 'streak', value: 5, label: '5 बेस्ट स्ट्रीक' },
       askOpeners: [
-        'Niti poochh rahi hai — sahi ranniti chuno:',
-        'Niti ka strategic sawal screen par hai:',
-        'Niti poochh rahi hai — dimaag se faisla lo:',
-        'Niti ne high-value mission sawal bheja hai:'
+        'नीति पूछ रही है — सही रणनीति चुनो:',
+        'नीति का रणनीतिक सवाल स्क्रीन पर है:',
+        'नीति पूछ रही है — सूझबूझ से फैसला लो:',
+        'नीति ने उच्च-मूल्य मिशन सवाल भेजा है:'
       ],
       praiseLines: [
-        'Smart move! Bilkul sahi ranniti chuni tumne.',
-        'Bahut badhiya! Tumhari decision power lajawab hai.',
-        'Ek number jawab! Treasury aur score dono badh rahe hain.',
-        'Perfect! Aise hi har round apne naam karo.'
+        'स्मार्ट चाल! बिल्कुल सही रणनीति चुनी तुमने।',
+        'बहुत बढ़िया! तुम्हारी निर्णय क्षमता लाजवाब है।',
+        'एक नंबर जवाब! ख़ज़ाना और स्कोर दोनों बढ़ रहे हैं।',
+        'परफेक्ट! ऐसे ही हर राउंड अपने नाम करो।'
       ],
       headshotLines: [
-        'GOLDEN HEADSHOT! Double reward aur full class!',
-        'Kya sharp mind hai! Instant headshot aur coins ki barish!',
-        'Masterstroke headshot! Ranniti 100% safal rahi!',
-        'Superb headshot! Shop ke liye khazana bhar gaya!'
+        'गोल्डन हेडशॉट! दोगुना इनाम और शानदार प्रदर्शन!',
+        'क्या तेज़ दिमाग है! तुरंत हेडशॉट और कॉइनों की बारिश!',
+        'मास्टरस्ट्रोक हेडशॉट! रणनीति सौ प्रतिशत सफल रही!',
+        'सुपर हेडशॉट! शॉप के लिए ख़ज़ाना भर गया!'
       ],
       missLines: [
-        'Koi baat nahi, strategy adjust karo aur note par dhyan do.',
-        'Thoda galti hui — par smart player ek baar dekh kar yaad kar leta hai.',
-        'Tension nahi! Is point ko save karke strong bana lo.',
-        'Agle round me smart comeback karna, abhi note suno.'
+        'कोई बात नहीं, रणनीति बदलो और नोट पर ध्यान दो।',
+        'थोड़ी चूक हुई — पर समझदार खिलाड़ी एक बार देखकर याद कर लेता है।',
+        'चिंता मत करो! इस बिंदु को सेव करके मज़बूत बना लो।',
+        'अगले राउंड में शानदार वापसी करना, अभी नोट सुनो।'
       ],
-      unlockLine: 'Niti unlock ho chuki hai! Ab har headshot par dugne coins milenge.'
+      unlockLine: 'नीति अनलॉक हो चुकी है! अब हर हेडशॉट पर दोगुने कॉइन मिलेंगे।'
     },
     {
       id: 'shabd',
-      name: 'Shabd',
+      name: 'शब्द',
       gender: 'F',
-      role: 'Language Scholar • Voice Boost',
+      role: 'भाषा विदुषी • वॉयस बूस्ट',
       skillKey: 'training_xp',
-      skillTitle: 'Echo Mastery',
-      skillDesc: 'Training hit par +15 bonus XP',
+      skillTitle: 'ध्वनि सिद्धि',
+      skillDesc: 'ट्रेनिंग हिट पर +15 अतिरिक्त XP बोनस',
       accent: '#14b8a6',
-      initial: 'SH',
+      initial: 'श',
       img: 'assets/chars/shabd.webp.png',
-      unlock: { type: 'notes', value: 10, label: '10 Saved Notes' },
+      unlock: { type: 'notes', value: 10, label: '10 सेव नोट्स' },
       askOpeners: [
-        'Shabd poochh rahi hai — har shabd par dhyan do:',
-        'Shabd ki aawaz me agla sawal suno:',
-        'Shabd poochh rahi hai — sahi uttar pehchano:',
-        'Shabd ne naya gyan-prashn samne rakha hai:'
+        'शब्द पूछ रही है — हर शब्द पर ध्यान दो:',
+        'शब्द की आवाज़ में अगला सवाल सुनो:',
+        'शब्द पूछ रही है — सही उत्तर पहचानो:',
+        'शब्द ने नया ज्ञान-प्रश्न सामने रखा है:'
       ],
       praiseLines: [
-        'Ati sundar! Tumhari padhai rang la rahi hai.',
-        'Sahi uttar! Har shabd bilkul saaf samajh aaya.',
-        'Wah! Isi tarah suno, samjho aur yaad rakho.',
-        'Shabash! Ekdum spasht aur sahi faisla.'
+        'अति सुंदर! तुम्हारी पढ़ाई रंग ला रही है।',
+        'सही उत्तर! हर शब्द बिल्कुल साफ़ समझ आया।',
+        'वाह! इसी तरह सुनो, समझो और याद रखो।',
+        'शाबाश! एकदम स्पष्ट और सही फैसला।'
       ],
       headshotLines: [
-        'CRYSTAL HEADSHOT! Sunte hi seedha sahi nishana!',
-        'Lajawab speed! Shabd aur smriti ka adbhut mel!',
-        'Direct headshot! Tumhari taiyari top level par hai!',
-        'Adbhut! Ek second bhi waste nahi kiya!'
+        'क्रिस्टल हेडशॉट! सुनते ही सीधा सही निशाना!',
+        'लाजवाब रफ़्तार! शब्द और स्मृति का अद्भुत मेल!',
+        'सीधा हेडशॉट! तुम्हारी तैयारी शीर्ष स्तर पर है!',
+        'अद्भुत! एक सेकंड भी व्यर्थ नहीं किया!'
       ],
       missLines: [
-        'Koi baat nahi, ab note ko dhyan se suno — aawaz se jaldi yaad hota hai.',
-        'Halka sa confusion tha, par ab yeh point bilkul clear ho jayega.',
-        'Seekhne ka safar aise hi chalta hai — rukna mat.',
-        'Is note ko bookmark kar lo, revision me bahut kaam aayega.'
+        'कोई बात नहीं, अब नोट को ध्यान से सुनो — आवाज़ से जल्दी याद होता है।',
+        'हल्का-सा भ्रम था, पर अब यह बिंदु बिल्कुल साफ़ हो जाएगा।',
+        'सीखने का सफ़र ऐसे ही चलता है — रुकना मत।',
+        'इस नोट को बुकमार्क कर लो, रिवीजन में बहुत काम आएगा।'
       ],
-      unlockLine: 'Shabd unlock ho chuki hai! Ab Training Ground ke har hit par extra XP milega.'
+      unlockLine: 'शब्द अनलॉक हो चुकी है! अब ट्रेनिंग ग्राउंड के हर हिट पर अतिरिक्त XP मिलेगा।'
     },
     {
       id: 'kala',
-      name: 'Kala',
+      name: 'कला',
       gender: 'M',
-      role: 'Diagram Scout • Zone Shield',
+      role: 'चित्र स्काउट • ज़ोन शील्ड',
       skillKey: 'start_ep',
-      skillTitle: 'Zone Barrier',
-      skillDesc: 'BR start par +30 extra EP shield',
+      skillTitle: 'ज़ोन सुरक्षा कवच',
+      skillDesc: 'BR की शुरुआत में +30 अतिरिक्त EP शील्ड',
       accent: '#38bdf8',
-      initial: 'KL',
+      initial: 'क',
       img: 'assets/chars/kala.webp.png',
       unlock: { type: 'xp', value: 800, label: '800 XP' },
       askOpeners: [
-        'Kala poochh raha hai — naksha aur tathya milao:',
-        'Kala ne zone scan karke sawal nikala hai:',
-        'Kala poochh raha hai — visual focus ke saath chuno:',
-        'Kala ka scout intel sawal:'
+        'कला पूछ रहा है — नक्शा और तथ्य मिलाओ:',
+        'कला ने ज़ोन स्कैन करके सवाल निकाला है:',
+        'कला पूछ रहा है — पूरे ध्यान के साथ चुनो:',
+        'कला का स्काउट इंटेल सवाल:'
       ],
       praiseLines: [
-        'Clean hit! Naksha bilkul sahi padha tumne.',
-        'Bahut badhiya! Zone shield aur accuracy dono mast hain.',
-        'Right on target! Agla sector clear karte hain.',
-        'Zabardast! Tumhari nazar tez ho gayi hai.'
+        'सटीक वार! नक्शा बिल्कुल सही पढ़ा तुमने।',
+        'बहुत बढ़िया! ज़ोन शील्ड और सटीकता दोनों शानदार हैं।',
+        'सीधा लक्ष्य पर! अगला सेक्टर साफ़ करते हैं।',
+        'ज़बरदस्त! तुम्हारी नज़र बहुत तेज़ हो गई है।'
       ],
       headshotLines: [
-        'PINPOINT HEADSHOT! Radar par seedha bullseye!',
-        'Kya baat hai! Zero hesitation, 100% precision!',
-        'Scout Master headshot! Dushman ko pata bhi nahi chala!',
-        'Ek number headshot! Clean aur crisp!'
+        'पिनपॉइंट हेडशॉट! रडार पर सीधा बुल्सआई!',
+        'क्या बात है! बिना झिझक, सौ प्रतिशत सटीकता!',
+        'स्काउट मास्टर हेडशॉट! दुश्मन को भनक भी नहीं लगी!',
+        'एक नंबर हेडशॉट! एकदम साफ़ और तेज़!'
       ],
       missLines: [
-        'Zone thoda tight tha, koi baat nahi — note dekh kar map clear karo.',
-        'EP shield bachav ke liye hai, tum bas concept pakka karo.',
-        'Agli baar is sawal ka visual yaad aate hi sahi hoga.',
-        'Koi tension nahi, Revenge list me isko mark kar diya hai.'
+        'ज़ोन थोड़ा कठिन था, कोई बात नहीं — नोट देखकर तस्वीर साफ़ करो।',
+        'EP कवच बचाव के लिए है, तुम बस विषय पक्का करो।',
+        'अगली बार इस सवाल की छवि याद आते ही सही होगा।',
+        'कोई चिंता नहीं, रिवेंज सूची में इसे दर्ज कर दिया है।'
       ],
-      unlockLine: 'Kala unlock ho gaya hai! Ab har Battle Royale ke start me 30 extra EP shield milegi.'
+      unlockLine: 'कला अनलॉक हो गया है! अब हर बैटल रॉयल की शुरुआत में 30 अतिरिक्त EP शील्ड मिलेगी।'
     },
     {
       id: 'tark',
-      name: 'Tark',
+      name: 'तर्क',
       gender: 'M',
-      role: 'Logic Striker • Combo Fury',
+      role: 'तर्क स्ट्राइकर • कॉम्बो फ्यूरी',
       skillKey: 'streak_heal',
-      skillTitle: 'Combo Surge',
-      skillDesc: 'Har 3-streak par +25 HP heal',
+      skillTitle: 'कॉम्बो ऊर्जा',
+      skillDesc: 'हर 3-स्ट्रीक पर +25 HP रिकवरी',
       accent: '#f97316',
-      initial: 'TK',
+      initial: 'त',
       img: 'assets/chars/tark.webp.png',
-      unlock: { type: 'wins', value: 3, label: '3 Wins' },
+      unlock: { type: 'wins', value: 3, label: '3 जीत' },
       askOpeners: [
-        'Tark poochh raha hai — combo todna mat:',
-        'Tark ka logic-strike sawal aa gaya hai:',
-        'Tark poochh raha hai — tez tark lagao:',
-        'Tark streak charge kar raha hai, jawab do:'
+        'तर्क पूछ रहा है — कॉम्बो टूटने मत देना:',
+        'तर्क का लॉजिक-स्ट्राइक सवाल आ गया है:',
+        'तर्क पूछ रहा है — तेज़ तर्क लगाओ:',
+        'तर्क स्ट्रीक चार्ज कर रहा है, उत्तर दो:'
       ],
       praiseLines: [
-        'Tagda hit! Combo meter upar ja raha hai!',
-        'Sahi tark! Isi aag ko zinda rakho.',
-        'Bahut badhiya! Streak ab khatarnak ho rahi hai.',
-        'Solid strike! Ek ke baad ek target gira rahe ho.'
+        'तगड़ा वार! कॉम्बो मीटर ऊपर जा रहा है!',
+        'सही तर्क! इसी जोश को ज़िंदा रखो।',
+        'बहुत बढ़िया! स्ट्रीक अब खतरनाक हो रही है।',
+        'सॉलिड स्ट्राइक! एक के बाद एक लक्ष्य गिरा रहे हो।'
       ],
       headshotLines: [
-        'FURY HEADSHOT! Aag laga di arena me!',
-        'Insane headshot! Combo overdrive mode chalu!',
-        'Boom! Tark aur speed ka explosive combination!',
-        'Legendary headshot! Koi tumhe rok nahi sakta!'
+        'फ्यूरी हेडशॉट! अखाड़े में आग लगा दी!',
+        'गज़ब का हेडशॉट! कॉम्बो ओवरड्राइव मोड चालू!',
+        'धमाकेदार! तर्क और रफ़्तार का विस्फोटक संगम!',
+        'लीजेंडरी हेडशॉट! कोई तुम्हें रोक नहीं सकता!'
       ],
       missLines: [
-        'Streak thodi ruki hai, par naya combo yahin se shuru hoga!',
-        'Galti ko fuel banao — note suno aur agla 3-streak phodo.',
-        'Koi baat nahi, ek miss se yoddha kamzor nahi hota.',
-        'Focus wapas lao — agla target tumhara hai!'
+        'स्ट्रीक थोड़ी रुकी है, पर नया कॉम्बो यहीं से शुरू होगा!',
+        'गलती को ताकत बनाओ — नोट सुनो और अगला 3-स्ट्रीक फोड़ो।',
+        'कोई बात नहीं, एक चूक से योद्धा कमज़ोर नहीं होता।',
+        'एकाग्रता वापस लाओ — अगला लक्ष्य तुम्हारा है!'
       ],
-      unlockLine: 'Tark unlock ho gaya hai! Ab har teen ki streak par 25 HP heal milegi.'
+      unlockLine: 'तर्क अनलॉक हो गया है! अब हर तीन की स्ट्रीक पर 25 HP रिकवरी मिलेगी।'
     },
     {
       id: 'maharathi',
-      name: 'Maharathi',
+      name: 'महारथी',
       gender: 'M',
-      role: 'Exam Legend • All-Rounder',
+      role: 'परीक्षा महानायक • ऑल-राउंडर',
       skillKey: 'legend_revive',
-      skillTitle: 'Amar Sankalp',
-      skillDesc: '+15% XP + 1 Free Revive (15 HP)',
+      skillTitle: 'अमर संकल्प',
+      skillDesc: '+15% XP बोनस + 1 निःशुल्क रिवाइव (15 HP)',
       accent: '#facc15',
-      initial: 'MR',
+      initial: 'म',
       img: 'assets/chars/maharathi.webp.png',
       unlock: { type: 'xp', value: 2000, label: '2000 XP' },
       askOpeners: [
-        'Maharathi poochh raha hai — topper ki tarah chuno:',
-        'Maharathi ka grandmaster sawal samne hai:',
-        'Maharathi poochh raha hai — poora dum dikhao:',
-        'Maharathi ne shikhar pariksha ka sawal rakha hai:'
+        'महारथी पूछ रहा है — टॉपर की तरह चुनो:',
+        'महारथी का ग्रैंडमास्टर सवाल सामने है:',
+        'महारथी पूछ रहा है — पूरा दम दिखाओ:',
+        'महारथी ने शिखर परीक्षा का सवाल रखा है:'
       ],
       praiseLines: [
-        'Maharathi level jawab! Topper mindset dikh raha hai.',
-        'Ati uttam! Har kadam shrestha ki or badh raha hai.',
-        'Shandar! Tumhari taiyari ab exam-ready lag rahi hai.',
-        'Sahi prahar! Aise hi vijay path par chalo.'
+        'महारथी स्तर का जवाब! टॉपर वाली सोच दिख रही है।',
+        'अति उत्तम! हर कदम श्रेष्ठता की ओर बढ़ रहा है।',
+        'शानदार! तुम्हारी तैयारी अब परीक्षा के लिए तैयार लग रही है।',
+        'सही प्रहार! ऐसे ही विजय पथ पर चलो।'
       ],
       headshotLines: [
-        'GRANDMASTER HEADSHOT! Pure arena me goonj uthi!',
-        'Maharathi style headshot! Ekdum avishvasniya speed!',
-        'Shat-pratishat sateek headshot! Top rank pakki hai!',
-        'Legendary precision! Dushman stambhit reh gaya!'
+        'ग्रैंडमास्टर हेडशॉट! पूरे अखाड़े में गूँज उठी!',
+        'महारथी स्टाइल हेडशॉट! एकदम अविश्वसनीय रफ़्तार!',
+        'शत-प्रतिशत सटीक हेडशॉट! शीर्ष रैंक पक्की है!',
+        'अद्वितीय सटीकता! विरोधी स्तंभित रह गया!'
       ],
       missLines: [
-        'Mahan yoddha bhi kabhi chookte hain — note grahankaro aur aage badho.',
-        'Amar sankalp yahi hai: har galti ko taaqat banana.',
-        'Yeh sawal ab tumhari kamzori nahi, jeet ki seedhi banega.',
-        'Dhairy rakho, agle prashn par shaandar wapsi hogi.'
+        'महान योद्धा भी कभी चूकते हैं — नोट ग्रहण करो और आगे बढ़ो।',
+        'अमर संकल्प यही है: हर गलती को ताकत बनाना।',
+        'यह सवाल अब तुम्हारी कमज़ोरी नहीं, जीत की सीढ़ी बनेगा।',
+        'धैर्य रखो, अगले प्रश्न पर शानदार वापसी होगी।'
       ],
-      unlockLine: 'Maharathi unlock ho gaya hai! Ab 15 percent extra XP aur ek muft revive tumhare saath hai.'
+      unlockLine: 'महारथी अनलॉक हो गया है! अब 15 प्रतिशत अतिरिक्त XP और एक मुफ्त रिवाइव तुम्हारे साथ है।'
     }
   ];
 
-  // Track last line index per character+pool so consecutive lines never repeat
+  // लगातार एक ही संवाद दोबारा न आए, इसके लिए इंडेक्स ट्रैकर
   const lastLineMap = {};
 
   function pickLine(charObj, poolKey) {
@@ -438,8 +438,7 @@
   }
 
   /**
-   * Renders a living character portrait with clean glowing initial-badge fallback
-   * whenever assets/chars/<id>.webp.png is missing (ZERO broken image icons).
+   * जीवंत कैरेक्टर पोर्ट्रेट रेंडरर — इमेज न मिलने पर चमकता देवनागरी अक्षर बैज
    */
   function renderPortrait(charObj, stateClass = 'state-idle', sizeClass = 'portrait-md') {
     const c = charObj || CHARACTERS[0];

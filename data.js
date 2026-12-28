@@ -1,7 +1,6 @@
 /* ==========================================================================
-   ITIHAS ARENA v2 — DATA & MULTI-SUBJECT PLUGIN REGISTRY
-   Clean schema: add Physics, Chemistry, Math, Biology, English or Hindi packs
-   via window.ITIHAS_DATA.registerSubjectPack(packObj) without touching game.js.
+   इतिहास अखाड़ा v2 (ITIHAS ARENA v2) — डेटा एवं मल्टी-सब्जेक्ट प्लगइन रजिस्ट्री
+   शुद्ध हिंदी देवनागरी लिपि संस्करण • बिहार बोर्ड एवं परीक्षा फोकस्ड
    ========================================================================== */
 
 (function () {
@@ -9,478 +8,478 @@
 
   const HISTORY_PACK = {
     id: 'history',
-    title: 'Itihas Arena',
-    subtitle: 'Mission 2027 • Bihar Board & Exam Tactical Edition',
+    title: 'इतिहास अखाड़ा',
+    subtitle: 'मिशन 2027 • बिहार बोर्ड एवं परीक्षा टैक्टिकल संस्करण',
     eras: [
-      { id: 'all', label: 'All Eras', short: 'All', icon: '🌐', desc: 'Ancient, Medieval, Modern aur Bihar ka full tactical mix.' },
-      { id: 'ancient', label: 'Ancient', short: 'Ancient', icon: '🏛️', desc: 'Sindhu Ghati se Maurya aur Gupta samrajya tak.' },
-      { id: 'medieval', label: 'Medieval', short: 'Medieval', icon: '⚔️', desc: 'Delhi Sultanate, Sher Shah, Mughal aur Bhakti yug.' },
-      { id: 'modern', label: 'Modern', short: 'Modern', icon: '🇮🇳', desc: '1857 kranti se Gandhi yug aur Samvidhan nirman tak.' },
-      { id: 'bihar', label: 'Bihar', short: 'Bihar', icon: '🔥', desc: 'Pataliputra, Nalanda, Kunwar Singh aur Bihar Gaurav.' }
+      { id: 'all', label: 'सभी काल', short: 'सभी काल', icon: '🌐', desc: 'प्राचीन, मध्यकालीन, आधुनिक और बिहार इतिहास का पूरा मिश्रण।' },
+      { id: 'ancient', label: 'प्राचीन काल', short: 'प्राचीन', icon: '🏛️', desc: 'सिंधु घाटी से मौर्य और गुप्त साम्राज्य तक।' },
+      { id: 'medieval', label: 'मध्यकाल', short: 'मध्यकाल', icon: '⚔️', desc: 'दिल्ली सल्तनत, शेरशाह, मुगल और भक्ति युग।' },
+      { id: 'modern', label: 'आधुनिक काल', short: 'आधुनिक', icon: '🇮🇳', desc: '1857 की क्रांति से गांधी युग और संविधान निर्माण तक।' },
+      { id: 'bihar', label: 'बिहार विशेष', short: 'बिहार', icon: '🔥', desc: 'पाटलिपुत्र, नालंदा, वीर कुँवर सिंह और बिहार गौरव।' }
     ],
 
     missions: {
       all: {
-        title: 'Operation: Itihas Sangram',
-        purpose: 'Poore Bharatiya Itihas ke high-yield exam sawalon par 90%+ accuracy aur fast recall pakka karna.',
-        speechHi: 'Commander, Operation Itihas Sangram live ho chuka hai. Har sawal aapke board exam ka ek target hai. Shant dimaag aur tez decision se maidan jeeto.',
+        title: 'ऑपरेशन: इतिहास संग्राम',
+        purpose: 'संपूर्ण भारतीय इतिहास के महत्वपूर्ण परीक्षा प्रश्नों पर 90%+ सटीकता और तेज़ स्मरण शक्ति पक्की करना।',
+        speechHi: 'कमांडर, ऑपरेशन इतिहास संग्राम शुरू हो चुका है। हर सवाल आपके बोर्ड परीक्षा का एक लक्ष्य है। शांत दिमाग और तेज़ फैसले से मैदान जीतो।',
         storyLines: [
-          'Bharat ka itihas sirf tarikhon ki kitab nahi, balki sabhyata, sahas aur samrajyon ki zinda kahani hai.',
-          'Sindhu Ghati ki shahri yojana se lekar Maurya aur Gupta kaal ke swarnim yug ne duniya ko vigyan aur shasan sikhaya.',
-          'Madhyakaal me Sher Shah Suri ki sadak-vyavastha, Akbar ki neeti aur Shivaji ke swarajya ne naye adhyay likhe.',
-          'Aadhunik kaal me 1857 ki chingari, Champaran ka satyagraha aur 1947 ki azaadi ne aadhunik Bharat ki neev rakhi.',
-          'Aaj is mission me har yug ke mukhya tathya aapko combat aur instant revision notes ke zariye hamesha ke liye yaad ho jayenge.'
+          'भारत का इतिहास केवल तारीखों की किताब नहीं, बल्कि सभ्यता, साहस और महान साम्राज्यों की जीवंत कहानी है।',
+          'सिंधु घाटी की नगर योजना से लेकर मौर्य और गुप्त काल के स्वर्णिम युग ने पूरी दुनिया को विज्ञान और शासन सिखाया।',
+          'मध्यकाल में शेरशाह सूरी की सड़क व्यवस्था, अकबर की नीति और छत्रपति शिवाजी के स्वराज्य ने नए अध्याय लिखे।',
+          'आधुनिक काल में 1857 की चिंगारी, चंपारण का सत्याग्रह और 1947 की आज़ादी ने आधुनिक भारत की नींव रखी।',
+          'आज इस मिशन में हर युग के मुख्य तथ्य आपको कॉम्बैट और तुरंत रिवीजन नोट्स के ज़रिए हमेशा के लिए याद हो जाएँगे।'
         ]
       },
       ancient: {
-        title: 'Operation: Prachin Virasat',
-        purpose: 'Harappa, Bauddh-Jain dharm, Maurya aur Gupta kaal ke core dates, sthal aur rachnayein lock karna.',
-        speechHi: 'Operation Prachin Virasat shuru ho raha hai. Harappa se Nalanda tak har prachin saboot par nazar rakho aur fast headshot score karo.',
+        title: 'ऑपरेशन: प्राचीन विरासत',
+        purpose: 'हड़प्पा, बौद्ध-जैन धर्म, मौर्य और गुप्त काल की प्रमुख तिथियाँ, स्थल और रचनाएँ पक्की करना।',
+        speechHi: 'ऑपरेशन प्राचीन विरासत शुरू हो रहा है। हड़प्पा से नालंदा तक हर प्राचीन प्रमाण पर नज़र रखो और तेज़ी से हेडशॉट स्कोर करो।',
         storyLines: [
-          'Lagbhag 2500 Eesa Purv me Sindhu Ghati Sabhyata ne pakki eenton, naliyon aur Lothal jaise bandargahon se duniya ko chaunkaya.',
-          'Chhathi shatabdi Eesa Purv me Gautam Buddha aur Bhagwan Mahavir ne ahinsa aur gyan ka naya marg dikhaya.',
-          'Chandragupta Maurya aur Chanakya ne Bharat ka pehla vishal samrajya banaya, jise Samrat Ashoka ne Kalinga yuddh ke baad dhamm-vijay me badal diya.',
-          'Gupta kaal ko Bharat ka Swarnim Yug kaha gaya, jab Aryabhata ne shunya aur khagol-shastra me kranti laayi aur Kumaragupta ne Nalanda Vishwavidyalaya banwaya.'
+          'लगभग 2500 ईसा पूर्व में सिंधु घाटी सभ्यता ने पक्की ईंटों, जल-निकासी और लोथल जैसे बंदरगाहों से दुनिया को चकित किया।',
+          'छठी शताब्दी ईसा पूर्व में गौतम बुद्ध और भगवान महावीर ने अहिंसा और ज्ञान का नया मार्ग दिखाया।',
+          'चंद्रगुप्त मौर्य और चाणक्य ने भारत का पहला विशाल साम्राज्य बनाया, जिसे सम्राट अशोक ने कलिंग युद्ध के बाद धम्म-विजय में बदल दिया।',
+          'गुप्त काल को भारत का स्वर्णिम युग कहा गया, जब आर्यभट्ट ने शून्य और खगोल-शास्त्र में क्रांति लाई और कुमारगुप्त ने नालंदा विश्वविद्यालय बनवाया।'
         ]
       },
       medieval: {
-        title: 'Operation: Madhyakaal Morcha',
-        purpose: 'Panipat, Sher Shah Suri, Mughal prashasan, Vijayanagara aur Bhakti andolan ke exam-favorite points pakke karna.',
-        speechHi: 'Madhyakaal Morcha active hai. Sultanate se Mughal aur Maratha yug tak ke nirnayak yuddh aur sudhar dhyan me rakho.',
+        title: 'ऑपरेशन: मध्यकाल मोर्चा',
+        purpose: 'पानीपत, शेरशाह सूरी, मुगल प्रशासन, विजयनगर और भक्ति आंदोलन के परीक्षा-प्रमुख बिंदु पक्के करना।',
+        speechHi: 'मध्यकाल मोर्चा सक्रिय है। सल्तनत से मुगल और मराठा युग तक के निर्णायक युद्ध और सुधार ध्यान में रखो।',
         storyLines: [
-          'Delhi Sultanate ke dauran Qutb Minar ka nirman aur Alauddin Khalji ke bazar sudhar itihas me khas pehchan rakhte hain.',
-          '1526 me Panipat ke pratham yuddh ne Bharat me Mughal samrajya ki neev rakhi, jabki 1540 me Bihar ke Sher Shah Suri ne Grand Trunk Road aur rupaye ka prachalan shuru kiya.',
-          'Akbar ne sulah-e-kul aur mansabdari vyavastha chalayi, jabki Maharana Pratap aur Chhatrapati Shivaji Maharaj ne swabhiman aur swarajya ka parcham buland kiya.',
-          'Dakshin me Harihara aur Bukka ne Vijayanagara samrajya basaya, aur Kabir-Nanak ke Bhakti andolan ne samaj ko ekta ka sandesh diya.'
+          'दिल्ली सल्तनत के दौरान क़ुतुब मीनार का निर्माण और अलाउद्दीन खिलजी के बाज़ार सुधार इतिहास में विशेष पहचान रखते हैं।',
+          '1526 में पानीपत के प्रथम युद्ध ने भारत में मुगल साम्राज्य की नींव रखी, जबकि 1540 में बिहार के शेरशाह सूरी ने ग्रैंड ट्रंक रोड और रुपये का प्रचलन शुरू किया।',
+          'अकबर ने सुलह-ए-कुल और मनसबदारी व्यवस्था चलाई, जबकि महाराणा प्रताप और छत्रपति शिवाजी महाराज ने स्वाभिमान और स्वराज्य का परचम बुलंद किया।',
+          'दक्षिण में हरिहर और बुक्का ने विजयनगर साम्राज्य बसाया, और कबीर व गुरु नानक के भक्ति आंदोलन ने समाज को एकता का संदेश दिया।'
         ]
       },
       modern: {
-        title: 'Operation: Swatantrata Sangram',
-        purpose: '1757 Plassey se lekar 1950 Samvidhan laagu hone tak ke sabhi andolan, varsh aur netaon ko crystal-clear karna.',
-        speechHi: 'Operation Swatantrata Sangram ka ailan ho gaya hai. Har andolan ki tarikh aur uska prabhav yaad rakho — ek bhi sawal miss nahi hona chahiye.',
+        title: 'ऑपरेशन: स्वतंत्रता संग्राम',
+        purpose: '1757 प्लासी से लेकर 1950 संविधान लागू होने तक के सभी आंदोलन, वर्ष और नायकों को स्पष्ट करना।',
+        speechHi: 'ऑपरेशन स्वतंत्रता संग्राम का ऐलान हो गया है। हर आंदोलन की तारीख और उसका प्रभाव याद रखो — एक भी सवाल छूटना नहीं चाहिए।',
         storyLines: [
-          '1757 ke Plassey aur 1764 ke Buxar yuddh ke baad East India Company ne Bharat par rajneetik pakad mazboot kar li.',
-          '1857 ki mahakranti ne angrezi shasan ki neev hila di, aur 1885 me Bharatiya Rashtriya Congress ki sthapna se sangathit azaadi ki ladai tez hui.',
-          '1917 me Mahatma Gandhi ne Bihar ke Champaran se apna pehla satyagraha chheda, jiske baad Asahyog, Dandi March aur 1942 ka Bharat Chhodo Andolan aaya.',
-          'Aakhirkar 15 August 1947 ko Bharat azaad hua aur 26 January 1950 ko hamara loktantrik Samvidhan poore desh me laagu hua.'
+          '1757 के प्लासी और 1764 के बक्सर युद्ध के बाद ईस्ट इंडिया कंपनी ने भारत पर राजनीतिक पकड़ मज़बूत कर ली।',
+          '1857 की महाक्रांति ने अंग्रेज़ी शासन की नींव हिला दी, और 1885 में भारतीय राष्ट्रीय कांग्रेस की स्थापना से संगठित आज़ादी की लड़ाई तेज़ हुई।',
+          '1917 में महात्मा गांधी ने बिहार के चंपारण से अपना पहला सत्याग्रह छेड़ा, जिसके बाद असहयोग, दांडी मार्च और 1942 का भारत छोड़ो आंदोलन आया।',
+          'आखिरकार 15 अगस्त 1947 को भारत आज़ाद हुआ और 26 जनवरी 1950 को हमारा लोकतांत्रिक संविधान पूरे देश में लागू हुआ।'
         ]
       },
       bihar: {
-        title: 'Operation: Bihar Gaurav',
-        purpose: 'Bihar Board ke sabse high-scoring Bihar Special itihas prashnon par 100% pakad banana.',
-        speechHi: 'Mission Bihar Gaurav launch ho raha hai. Magadh, Nalanda, Sasaram aur Champaran ki dharti ke itihas par poori command dikhao!',
+        title: 'ऑपरेशन: बिहार गौरव',
+        purpose: 'बिहार बोर्ड के सबसे अधिक अंक दिलाने वाले बिहार विशेष इतिहास प्रश्नों पर 100% पकड़ बनाना।',
+        speechHi: 'मिशन बिहार गौरव लॉन्च हो रहा है। मगध, नालंदा, सासाराम और चंपारण की धरती के इतिहास पर पूरी कमांड दिखाओ!',
         storyLines: [
-          'Bihar ki dharti prachin Bharat me shakti aur shiksha ka kendra rahi hai, jahan Udayin ne Ganga-Son ke sangam par Pataliputra nagari basayi.',
-          'Bodh Gaya me Gautam Buddha ko gyan prapt hua, aur Nalanda tatha Vikramshila vishwavidyalayon me videshon se chhatra padhne aate the.',
-          'Madhyakaal me Sasaram ke Sher Shah Suri ne poore Bharat ko sadak aur prashasan ka naya model diya.',
-          '1857 me Jagdishpur ke 80 varshiya Veer Kunwar Singh ne angrezon ko dhool chatayi, aur 1917 ke Champaran Satyagraha ne desh ki azaadi ka rukh badal diya.',
-          'Desh ke pratham Rashtrapati Dr. Rajendra Prasad aur Sampoorna Kranti ke nayak Jayaprakash Narayan bhi isi pavan bhumi ke ratna the.'
+          'बिहार की धरती प्राचीन भारत में शक्ति और शिक्षा का केंद्र रही है, जहाँ उदायिन ने गंगा-सोन के संगम पर पाटलिपुत्र नगरी बसाई।',
+          'बोधगया में गौतम बुद्ध को ज्ञान प्राप्त हुआ, और नालंदा तथा विक्रमशिला विश्वविद्यालयों में विदेशों से छात्र पढ़ने आते थे।',
+          'मध्यकाल में सासाराम के शेरशाह सूरी ने पूरे भारत को सड़क और प्रशासन का नया मॉडल दिया।',
+          '1857 में जगदीशपुर के 80 वर्षीय वीर कुँवर सिंह ने अंग्रेज़ों को धूल चटाई, और 1917 के चंपारण सत्याग्रह ने देश की आज़ादी का रुख बदल दिया।',
+          'देश के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद और संपूर्ण क्रांति के नायक जयप्रकाश नारायण भी इसी पावन भूमि के रत्न थे।'
         ]
       }
     },
 
     questions: [
-      /* ===================== ANCIENT (10) ===================== */
+      /* ===================== प्राचीन काल (10) ===================== */
       {
         id: 'anc_01',
         era: 'ancient',
-        qHi: 'Sindhu Ghati Sabhyata ka prasiddh bandargah (dockyard) kis sthal par mila tha?',
-        options: ['Harappa', 'Mohenjodaro', 'Lothal', 'Kalibangan'],
+        qHi: 'सिंधु घाटी सभ्यता का प्रसिद्ध बंदरगाह (गोदीबाड़ा) किस स्थल पर मिला था?',
+        options: ['हड़प्पा', 'मोहनजोदड़ो', 'लोथल', 'कालीबंगा'],
         ans: 2,
-        hintHi: 'Yeh sthal Gujarat me Bhogava nadi ke kinare sthit hai.',
-        noteHi: 'Lothal Sindhu Ghati Sabhyata ka pramukh bandargah nagar tha, jo vartaman Gujarat me sthit hai. Yahan pakki eenton ka vishal godi-bada (dockyard) mila tha, jo samudri vyapar ka saboot deta hai.'
+        hintHi: 'यह स्थल गुजरात में भोगवा नदी के किनारे स्थित है।',
+        noteHi: 'लोथल सिंधु घाटी सभ्यता का प्रमुख बंदरगाह नगर था, जो वर्तमान गुजरात में स्थित है। यहाँ पक्की ईंटों का विशाल गोदीबाड़ा (डॉकयार्ड) मिला था, जो समुद्री व्यापार का प्रमाण देता है।'
       },
       {
         id: 'anc_02',
         era: 'ancient',
-        qHi: 'Bharat ka sabse prachin Ved kaun sa hai?',
-        options: ['Samaveda', 'Rigveda', 'Yajurveda', 'Atharvaveda'],
+        qHi: 'भारत का सबसे प्राचीन वेद कौन-सा है?',
+        options: ['सामवेद', 'ऋग्वेद', 'यजुर्वेद', 'अथर्ववेद'],
         ans: 1,
-        hintHi: 'Isme 10 mandal aur 1028 sukt hain, tatha Gayatri Mantra bhi isi me hai.',
-        noteHi: 'Rigveda Bharat aur vishva ka sabse prachin dharmik granth mana jata hai. Isme kul 10 mandal aur 1028 sukt hain, aur prasiddh Gayatri Mantra iske teesre mandal me milta hai.'
+        hintHi: 'इसमें 10 मंडल और 1028 सूक्त हैं, तथा गायत्री मंत्र भी इसी में है।',
+        noteHi: 'ऋग्वेद भारत और विश्व का सबसे प्राचीन धार्मिक ग्रंथ माना जाता है। इसमें कुल 10 मंडल और 1028 सूक्त हैं, और प्रसिद्ध गायत्री मंत्र इसके तीसरे मंडल में मिलता है।'
       },
       {
         id: 'anc_03',
         era: 'ancient',
-        qHi: 'Gautam Buddha ko gyan (Bodhi) ki prapti kis sthan par hui thi?',
-        options: ['Sarnath', 'Lumbini', 'Kushinagar', 'Bodh Gaya'],
+        qHi: 'गौतम बुद्ध को ज्ञान (बोधि) की प्राप्ति किस स्थान पर हुई थी?',
+        options: ['सारनाथ', 'लुंबिनी', 'कुशीनगर', 'बोधगया'],
         ans: 3,
-        hintHi: 'Yeh Bihar me Niranjana (Phalgu) nadi ke tat par Peepal vriksh ke neeche hua tha.',
-        noteHi: 'Gautam Buddha ko 35 varsh ki aayu me Bihar ke Bodh Gaya me Peepal vriksh ke neeche gyan prapt hua. Unhone apna pehla updesh Sarnath me diya tha, jise Dharmachakrapravartan kehte hain.'
+        hintHi: 'यह बिहार में निरंजना (फल्गु) नदी के तट पर पीपल वृक्ष के नीचे हुआ था।',
+        noteHi: 'गौतम बुद्ध को 35 वर्ष की आयु में बिहार के बोधगया में पीपल वृक्ष के नीचे ज्ञान प्राप्त हुआ। उन्होंने अपना पहला उपदेश सारनाथ में दिया था, जिसे धर्मचक्रप्रवर्तन कहते हैं।'
       },
       {
         id: 'anc_04',
         era: 'ancient',
-        qHi: 'Jain dharm ke 24ven aur antim Tirthankar kaun the?',
-        options: ['Rishabhadeva', 'Parshvanath', 'Bhagwan Mahavir', 'BhadraBahu'],
+        qHi: 'जैन धर्म के 24वें और अंतिम तीर्थंकर कौन थे?',
+        options: ['ऋषभदेव', 'पार्श्वनाथ', 'भगवान महावीर', 'भद्रबाहु'],
         ans: 2,
-        hintHi: 'Unka janm Vaishali ke Kundagrama me hua tha aur unka bachpan ka naam Vardhamana tha.',
-        noteHi: 'Bhagwan Mahavir Jain dharm ke 24ven aur antim Tirthankar the. Unka janm 540 Eesa Purv ke aaspaas Vaishali ke Kundagrama (Bihar) me hua tha aur nirvana Pawapuri me prapt hua.'
+        hintHi: 'उनका जन्म वैशाली के कुंडग्राम में हुआ था और बचपन का नाम वर्धमान था।',
+        noteHi: 'भगवान महावीर जैन धर्म के 24वें और अंतिम तीर्थंकर थे। उनका जन्म 540 ईसा पूर्व के आसपास वैशाली के कुंडग्राम (बिहार) में हुआ था और निर्वाण पावापुरी में प्राप्त हुआ।'
       },
       {
         id: 'anc_05',
         era: 'ancient',
-        qHi: 'Prasiddh granth "Arthashastra" ke lekhak kaun the?',
-        options: ['Megasthenes', 'Kautilya (Chanakya)', 'Kalidasa', 'Banabhatta'],
+        qHi: 'प्रसिद्ध ग्रंथ "अर्थशास्त्र" के लेखक कौन थे?',
+        options: ['मेगस्थनीज़', 'कौटिल्य (चाणक्य)', 'कालिदास', 'बाणभट्ट'],
         ans: 1,
-        hintHi: 'Ve Chandragupta Maurya ke guru aur mahamantri the.',
-        noteHi: 'Arthashastra ki rachna Kautilya (Chanakya ya Vishnugupta) ne ki thi. Naam ke bawajood yeh mukhya roop se rajneeti, kootneeti aur Maurya kaalin prashasan par aadharit granth hai.'
+        hintHi: 'वे चंद्रगुप्त मौर्य के गुरु और महामंत्री थे।',
+        noteHi: 'अर्थशास्त्र की रचना कौटिल्य (चाणक्य या विष्णुगुप्त) ने की थी। नाम के बावजूद यह मुख्य रूप से राजनीति, कूटनीति और मौर्यकालीन प्रशासन पर आधारित ग्रंथ है।'
       },
       {
         id: 'anc_06',
         era: 'ancient',
-        qHi: 'Samrat Ashoka ne Kalinga ka prasiddh yuddh kis varsh lada tha?',
-        options: ['261 Eesa Purv', '326 Eesa Purv', '185 Eesa Purv', '273 Eesa Purv'],
+        qHi: 'सम्राट अशोक ने कलिंग का प्रसिद्ध युद्ध किस वर्ष लड़ा था?',
+        options: ['261 ईसा पूर्व', '326 ईसा पूर्व', '185 ईसा पूर्व', '273 ईसा पूर्व'],
         ans: 0,
-        hintHi: 'Yeh unke rajyabhishek ke 8ven varsh me hua tha aur 13ven shilalekh me varnit hai.',
-        noteHi: 'Samrat Ashoka ne 261 Eesa Purv me Kalinga par vijay prapt ki thi. Is yuddh ke bhari raktpaat ko dekhkar unhone yuddh-neeti tyag di aur Bauddh dharm tatha Dhamm-vijay ka marg apnaya.'
+        hintHi: 'यह उनके राज्याभिषेक के 8वें वर्ष में हुआ था और 13वें शिलालेख में वर्णित है।',
+        noteHi: 'सम्राट अशोक ने 261 ईसा पूर्व में कलिंग पर विजय प्राप्त की थी। इस युद्ध के भारी रक्तपात को देखकर उन्होंने युद्ध-नीति त्याग दी और बौद्ध धर्म तथा धम्म-विजय का मार्ग अपनाया।'
       },
       {
         id: 'anc_07',
         era: 'ancient',
-        qHi: 'Prachin Nalanda Vishwavidyalaya ki sthapna kis shasak ne karwayi thi?',
-        options: ['Chandragupta II', 'Samudragupta', 'Kumaragupta I', 'Harshavardhana'],
+        qHi: 'प्राचीन नालंदा विश्वविद्यालय की स्थापना किस शासक ने करवाई थी?',
+        options: ['चंद्रगुप्त द्वितीय', 'समुद्रगुप्त', 'कुमारगुप्त प्रथम', 'हर्षवर्धन'],
         ans: 2,
-        hintHi: 'Ve Gupta vansh ke shasak the aur 5vin shatabdi me shasan karte the.',
-        noteHi: 'Nalanda Vishwavidyalaya ki sthapna Gupta shasak Kumaragupta I ne 5vin shatabdi Eesvi me karwayi thi. Chini yatri Hiuen Tsang ne yahan adhyayan kiya aur iski bhavyata ka varnan kiya hai.'
+        hintHi: 'वे गुप्त वंश के शासक थे और पाँचवीं शताब्दी में शासन करते थे।',
+        noteHi: 'नालंदा विश्वविद्यालय की स्थापना गुप्त शासक कुमारगुप्त प्रथम ने पाँचवीं शताब्दी ईस्वी में करवाई थी। चीनी यात्री ह्वेनसांग ने यहाँ अध्ययन किया और इसकी भव्यता का वर्णन किया है।'
       },
       {
         id: 'anc_08',
         era: 'ancient',
-        qHi: '"Indica" namak prasiddh pustak kis videshi yatri ne likhi thi?',
-        options: ['Fa-Hien', 'Hiuen Tsang', 'Al-Biruni', 'Megasthenes'],
+        qHi: '"इंडिका" नामक प्रसिद्ध पुस्तक किस विदेशी यात्री ने लिखी थी?',
+        options: ['फाह्यान', 'ह्वेनसांग', 'अल-बरूनी', 'मेगस्थनीज़'],
         ans: 3,
-        hintHi: 'Ve Seleucus Nicator ke rajdoot bankar Chandragupta Maurya ke darbar me aaye the.',
-        noteHi: 'Megasthenes Yunan ke shasak Seleucus Nicator ka rajdoot tha, jo Chandragupta Maurya ke darbar me Pataliputra aaya tha. Uski pustak Indica se Maurya nagar prashasan aur samaj ki mahatvapurna jankari milti hai.'
+        hintHi: 'वे सेल्यूकस निकेटर के राजदूत बनकर चंद्रगुप्त मौर्य के दरबार में आए थे।',
+        noteHi: 'मेगस्थनीज़ यूनान के शासक सेल्यूकस निकेटर का राजदूत था, जो चंद्रगुप्त मौर्य के दरबार में पाटलिपुत्र आया था। उसकी पुस्तक इंडिका से मौर्य नगर प्रशासन और समाज की महत्वपूर्ण जानकारी मिलती है।'
       },
       {
         id: 'anc_09',
         era: 'ancient',
-        qHi: 'Kis Gupta shasak ko "Bharat ka Napoleon" kaha jata hai?',
-        options: ['Samudragupta', 'Skandagupta', 'Srigupta', 'Chandragupta I'],
+        qHi: 'किस गुप्त शासक को "भारत का नेपोलियन" कहा जाता है?',
+        options: ['समुद्रगुप्त', 'स्कंदगुप्त', 'श्रीगुप्त', 'चंद्रगुप्त प्रथम'],
         ans: 0,
-        hintHi: 'Unki vijayon ka varnan Harishena dwara likhit Prayag Prashasti me milta hai.',
-        noteHi: 'Itihaskar V.A. Smith ne Samudragupta ko unki avijit sainya vijayon ke karan Bharat ka Napoleon kaha hai. Unke sikkon par unhe Veena bajate hue bhi dikhaya gaya hai.'
+        hintHi: 'उनकी विजयों का वर्णन हरिषेण द्वारा लिखित प्रयाग प्रशस्ति में मिलता है।',
+        noteHi: 'इतिहासकार वी. ए. स्मिथ ने समुद्रगुप्त को उनकी अविजित सैन्य विजयों के कारण भारत का नेपोलियन कहा है। उनके सिक्कों पर उन्हें वीणा बजाते हुए भी दिखाया गया है।'
       },
       {
         id: 'anc_10',
         era: 'ancient',
-        qHi: 'Prachin Bharat ke kis mahan ganitagya ne "Aryabhatiya" likhi aur shunya ke siddhant me yogdan diya?',
-        options: ['Varahamihira', 'Aryabhata', 'Charaka', 'Sushruta'],
+        qHi: 'प्राचीन भारत के किस महान गणितज्ञ ने "आर्यभटीय" लिखी और शून्य के सिद्धांत में योगदान दिया?',
+        options: ['वराहमिहिर', 'आर्यभट्ट', 'चरक', 'सुश्रुत'],
         ans: 1,
-        hintHi: 'Unka sambandh Kusumapura (Pataliputra) se tha aur Bharat ka pehla upgrah unke naam par tha.',
-        noteHi: 'Aryabhata Gupta kaal ke mahan ganitagya aur khagolshastri the, jinka sambandh Kusumapura (Pataliputra) se tha. Unhone bataya ki Prithvi apni dhuri par ghoomti hai aur surya-chandra grahan ka vaigyanik karan diya.'
+        hintHi: 'उनका संबंध कुसुमपुर (पाटलिपुत्र) से था और भारत का पहला उपग्रह उनके नाम पर था।',
+        noteHi: 'आर्यभट्ट गुप्त काल के महान गणितज्ञ और खगोलशास्त्री थे, जिनका संबंध कुसुमपुर (पाटलिपुत्र) से था। उन्होंने बताया कि पृथ्वी अपनी धुरी पर घूमती है और सूर्य-चंद्र ग्रहण का वैज्ञानिक कारण दिया।'
       },
 
-      /* ===================== MEDIEVAL (10) ===================== */
+      /* ===================== मध्यकाल (10) ===================== */
       {
         id: 'med_01',
         era: 'medieval',
-        qHi: 'Panipat ka pratham yuddh kab aur kiske beech hua tha?',
-        options: ['1526 — Babur aur Ibrahim Lodi', '1556 — Akbar aur Hemu', '1761 — Maratha aur Abdali', '1527 — Babur aur Rana Sanga'],
+        qHi: 'पानीपत का प्रथम युद्ध कब और किसके बीच हुआ था?',
+        options: ['1526 — बाबर और इब्राहिम लोदी', '1556 — अकबर और हेमू', '1761 — मराठा और अब्दाली', '1527 — बाबर और राणा सांगा'],
         ans: 0,
-        hintHi: 'Isi yuddh ke baad Bharat me Mughal samrajya ki neev padi thi.',
-        noteHi: 'Panipat ka pratham yuddh 21 April 1526 ko Babur aur Delhi ke Sultan Ibrahim Lodi ke beech hua tha. Babur ne topkhane aur Tulughma yuddh neeti ka upyog karke vijay payi aur Mughal vansh sthapit kiya.'
+        hintHi: 'इसी युद्ध के बाद भारत में मुगल साम्राज्य की नींव पड़ी थी।',
+        noteHi: 'पानीपत का प्रथम युद्ध 21 अप्रैल 1526 को बाबर और दिल्ली के सुल्तान इब्राहिम लोदी के बीच हुआ था। बाबर ने तोपखाने और तुलुगमा युद्ध नीति का उपयोग करके विजय पाई और मुगल वंश स्थापित किया।'
       },
       {
         id: 'med_02',
         era: 'medieval',
-        qHi: 'Grand Trunk Road (Sadak-e-Azam) ka nirman aur "Rupiya" chandi ka sikka kisne chalwaya?',
-        options: ['Akbar', 'Sher Shah Suri', 'Humayun', 'Shah Jahan'],
+        qHi: 'ग्रैंड ट्रंक रोड (सड़क-ए-आज़म) का निर्माण और चाँदी का "रुपया" सिक्का किसने चलवाया?',
+        options: ['अकबर', 'शेरशाह सूरी', 'हुमायूँ', 'शाहजहाँ'],
         ans: 1,
-        hintHi: 'Unka bhavya maqbara Bihar ke Sasaram (Rohtas) me talab ke beech sthit hai.',
-        noteHi: 'Sher Shah Suri ne Sonargaon (Bengal) se Peshawar tak Sadak-e-Azam (Grand Trunk Road) banwayi aur 178 grain ka chandi ka Rupiya chalwaya. Unka prasiddh maqbara Bihar ke Sasaram me sthit hai.'
+        hintHi: 'उनका भव्य मकबरा बिहार के सासाराम (रोहतास) में तालाब के बीच स्थित है।',
+        noteHi: 'शेरशाह सूरी ने सोनारगाँव (बंगाल) से पेशावर तक सड़क-ए-आज़म (ग्रैंड ट्रंक रोड) बनवाई और 178 ग्रेन का चाँदी का रुपया चलवाया। उनका प्रसिद्ध मकबरा बिहार के सासाराम में स्थित है।'
       },
       {
         id: 'med_03',
         era: 'medieval',
-        qHi: 'Akbar ne "Din-i-Ilahi" (Tauhid-i-Ilahi) ki shuruat kis varsh ki thi?',
+        qHi: 'अकबर ने "दीन-ए-इलाही" (तौहीद-ए-इलाही) की शुरुआत किस वर्ष की थी?',
         options: ['1556', '1576', '1582', '1605'],
         ans: 2,
-        hintHi: 'Yeh sabhi dharmon ke acchhe siddhanton ka samanvay tha aur Birbal ise swikar karne wale pehle Hindu the.',
-        noteHi: 'Samrat Akbar ne 1582 me Din-i-Ilahi ki shuruat ki, jiska uddeshya sabhi dharmon ke beech sahishnuta aur ekta badhana tha. Iske pradhan purohit Abul Fazl the aur Birbal isme shamil hone wale pehle Hindu the.'
+        hintHi: 'यह सभी धर्मों के अच्छे सिद्धांतों का समन्वय था और बीरबल इसे स्वीकार करने वाले पहले हिंदू थे।',
+        noteHi: 'सम्राट अकबर ने 1582 में दीन-ए-इलाही की शुरुआत की, जिसका उद्देश्य सभी धर्मों के बीच सहिष्णुता और एकता बढ़ाना था। इसके प्रधान पुरोहित अबुल फ़ज़ल थे और बीरबल इसमें शामिल होने वाले पहले हिंदू थे।'
       },
       {
         id: 'med_04',
         era: 'medieval',
-        qHi: '1576 ka prasiddh Haldighati ka yuddh kiske beech lada gaya tha?',
-        options: ['Shivaji aur Aurangzeb', 'Maharana Pratap aur Akbar ki sena', 'Prithviraj aur Ghori', 'Rana Sanga aur Babur'],
+        qHi: '1576 का प्रसिद्ध हल्दीघाटी का युद्ध किसके बीच लड़ा गया था?',
+        options: ['शिवाजी और औरंगज़ेब', 'महाराणा प्रताप और अकबर की सेना', 'पृथ्वीराज और ग़ोरी', 'राणा सांगा और बाबर'],
         ans: 1,
-        hintHi: 'Mughal sena ka netritva Raja Man Singh kar rahe the aur Chetak ghoda isi yuddh se juda hai.',
-        noteHi: 'Haldighati ka yuddh 18 June 1576 ko Mewar ke Maharana Pratap aur Akbar ki sena (netritva: Man Singh) ke beech hua. Maharana Pratap ne kabhi adheenta swikar nahi ki aur shaurya ke pratik bane.'
+        hintHi: 'मुगल सेना का नेतृत्व राजा मानसिंह कर रहे थे और चेतक घोड़ा इसी युद्ध से जुड़ा है।',
+        noteHi: 'हल्दीघाटी का युद्ध 18 जून 1576 को मेवाड़ के महाराणा प्रताप और अकबर की सेना (नेतृत्व: मानसिंह) के बीच हुआ। महाराणा प्रताप ने कभी अधीनता स्वीकार नहीं की और शौर्य के प्रतीक बने।'
       },
       {
         id: 'med_05',
         era: 'medieval',
-        qHi: 'Chhatrapati Shivaji Maharaj ka rajyabhishek 1674 me kis kile me hua tha?',
-        options: ['Pratapgad', 'Sinhagad', 'Raigad', 'Torna'],
+        qHi: 'छत्रपति शिवाजी महाराज का राज्याभिषेक 1674 में किस किले में हुआ था?',
+        options: ['प्रतापगढ़', 'सिंहगढ़', 'रायगढ़', 'तोरणा'],
         ans: 2,
-        hintHi: 'Yeh Maratha samrajya ki rajdhani thi aur Pandit Gaga Bhatt ne rajyabhishek karwaya tha.',
-        noteHi: '6 June 1674 ko Raigad ke kile me Chhatrapati Shivaji Maharaj ka vidhivat rajyabhishek hua. Unhone Ashtapradhan mantriparishad ka gathan kiya aur Hindavi Swarajya ki neev mazboot ki.'
+        hintHi: 'यह मराठा साम्राज्य की राजधानी थी और पंडित गंगाभट्ट ने राज्याभिषेक करवाया था।',
+        noteHi: '6 जून 1674 को रायगढ़ के किले में छत्रपति शिवाजी महाराज का विधिवत राज्याभिषेक हुआ। उन्होंने अष्टप्रधान मंत्रिपरिषद का गठन किया और हिंदवी स्वराज्य की नींव मज़बूत की।'
       },
       {
         id: 'med_06',
         era: 'medieval',
-        qHi: 'Dakshin Bharat ke prasiddh Vijayanagara Samrajya ki sthapna 1336 me kisne ki thi?',
-        options: ['Krishnadevaraya', 'Harihara aur Bukka', 'Raja Raja Chola', 'Alauddin Bahman Shah'],
+        qHi: 'दक्षिण भारत के प्रसिद्ध विजयनगर साम्राज्य की स्थापना 1336 में किसने की थी?',
+        options: ['कृष्णदेवराय', 'हरिहर और बुक्का', 'राजराज चोल', 'अलाउद्दीन बहमन शाह'],
         ans: 1,
-        hintHi: 'Yeh dono bhai the aur unhone Tungabhadra nadi ke kinare rajdhani Hampi basayi.',
-        noteHi: 'Vijayanagara Samrajya ki sthapna 1336 me Harihara aur Bukka namak do bhaiyon ne Guru Vidyaranya ke aashirwad se ki thi. Is samrajya ke sabse mahan shasak Tuluva vansh ke Krishnadevaraya the.'
+        hintHi: 'ये दोनों भाई थे और इन्होंने तुंगभद्रा नदी के किनारे राजधानी हम्पी बसाई।',
+        noteHi: 'विजयनगर साम्राज्य की स्थापना 1336 में हरिहर और बुक्का नामक दो भाइयों ने गुरु विद्यारण्य के आशीर्वाद से की थी। इस साम्राज्य के सबसे महान शासक तुलुव वंश के कृष्णदेवराय थे।'
       },
       {
         id: 'med_07',
         era: 'medieval',
-        qHi: 'Delhi me Qutb Minar ka nirman karya kisne shuru karwaya aur kisne poora karwaya?',
-        options: ['Qutb-ud-din Aibak ne shuru, Iltutmish ne poora', 'Balban ne shuru, Alauddin ne poora', 'Iltutmish ne shuru, Razia ne poora', 'Aibak ne shuru, Firoz Tughlaq ne shuru'],
+        qHi: 'दिल्ली में क़ुतुब मीनार का निर्माण कार्य किसने शुरू करवाया और किसने पूरा करवाया?',
+        options: ['क़ुतुबुद्दीन ऐबक ने शुरू, इल्तुतमिश ने पूरा', 'बलबन ने शुरू, अलाउद्दीन ने पूरा', 'इल्तुतमिश ने शुरू, रज़िया ने पूरा', 'ऐबक ने शुरू, फिरोज़ तुगलक ने पूरा'],
         ans: 0,
-        hintHi: 'Ghulam vansh ke sansthapak ne iski neev rakhi aur unke damad ne ise poora karwaya.',
-        noteHi: 'Qutb Minar ka nirman Qutb-ud-din Aibak ne sufi sant Qutbuddin Bakhtiyar Kaki ki yaad me shuru karwaya. Ise poora Iltutmish ne karwaya, aur baad me Firoz Shah Tughlaq ne iski upari manzil ki marammat karwayi.'
+        hintHi: 'गुलाम वंश के संस्थापक ने इसकी नींव रखी और उनके दामाद ने इसे पूरा करवाया।',
+        noteHi: 'क़ुतुब मीनार का निर्माण क़ुतुबुद्दीन ऐबक ने सूफी संत क़ुतुबुद्दीन बख्तियार काकी की याद में शुरू करवाया। इसे पूरा इल्तुतमिश ने करवाया, और बाद में फिरोज़ शाह तुगलक ने इसकी ऊपरी मंज़िल की मरम्मत करवाई।'
       },
       {
         id: 'med_08',
         era: 'medieval',
-        qHi: 'Delhi Sultanate ke kis shasak ne sakht "Bazar Niyantran Pranali" (Market Control) laagu ki thi?',
-        options: ['Muhammad bin Tughlaq', 'Alauddin Khalji', 'Ghiyasuddin Balban', 'Sikandar Lodi'],
+        qHi: 'दिल्ली सल्तनत के किस शासक ने सख़्त "बाज़ार नियंत्रण प्रणाली" लागू की थी?',
+        options: ['मुहम्मद बिन तुगलक', 'अलाउद्दीन खिलजी', 'ग़यासुद्दीन बलबन', 'सिकंदर लोदी'],
         ans: 1,
-        hintHi: 'Unhone vishal sthayi sena rakhne aur daag-huliya pratha ke liye yeh vyavastha chalayi.',
-        noteHi: 'Alauddin Khalji ne kam vetan me badi sthayi sena rakhne ke liye Bazar Niyantran Pranali laagu ki thi. Isme sabhi avashyak vastuon ke daam nishchit kar diye gaye aur Shahna-i-Mandi adhikari niyukt hua.'
+        hintHi: 'उन्होंने विशाल स्थायी सेना रखने और दाग-हुलिया प्रथा के लिए यह व्यवस्था चलाई।',
+        noteHi: 'अलाउद्दीन खिलजी ने कम वेतन में बड़ी स्थायी सेना रखने के लिए बाज़ार नियंत्रण प्रणाली लागू की थी। इसमें सभी आवश्यक वस्तुओं के दाम निश्चित कर दिए गए और शहना-ए-मंडी अधिकारी नियुक्त हुआ।'
       },
       {
         id: 'med_09',
         era: 'medieval',
-        qHi: 'Bhakti andolan ke prasiddh sant Kabir ke dohon ka sangrah kis naam se jana jata hai?',
-        options: ['Ramcharitmanas', 'Bijak', 'Padmavat', 'Sursagar'],
+        qHi: 'भक्ति आंदोलन के प्रसिद्ध संत कबीर के दोहों का संग्रह किस नाम से जाना जाता है?',
+        options: ['रामचरितमानस', 'बीजक', 'पद्मावत', 'सूरसागर'],
         ans: 1,
-        hintHi: 'Isme Sakhi, Sabad aur Ramaini teen bhag hote hain.',
-        noteHi: 'Sant Kabir Nirguna Bhakti dhara ke pramukh sant the, jinhone jati-paati aur aadamabar ka virodh kiya. Unki vaniyon ka pramukh sangrah "Bijak" kehlata hai, jisme Sakhi, Sabad aur Ramaini shamil hain.'
+        hintHi: 'इसमें साखी, सबद और रमैनी तीन भाग होते हैं।',
+        noteHi: 'संत कबीर निर्गुण भक्ति धारा के प्रमुख संत थे, जिन्होंने जाति-पाँति और आडंबर का विरोध किया। उनकी वाणियों का प्रमुख संग्रह "बीजक" कहलाता है, जिसमें साखी, सबद और रमैनी शामिल हैं।'
       },
       {
         id: 'med_10',
         era: 'medieval',
-        qHi: 'Sikh dharm ke sansthapak aur pratham Guru kaun the?',
-        options: ['Guru Gobind Singh Ji', 'Guru Arjan Dev Ji', 'Guru Nanak Dev Ji', 'Guru Tegh Bahadur Ji'],
+        qHi: 'सिख धर्म के संस्थापक और प्रथम गुरु कौन थे?',
+        options: ['गुरु गोबिंद सिंह जी', 'गुरु अर्जन देव जी', 'गुरु नानक देव जी', 'गुरु तेग़ बहादुर जी'],
         ans: 2,
-        hintHi: 'Unka janm 1469 me Talwandi (Nankana Sahib) me hua tha.',
-        noteHi: 'Guru Nanak Dev Ji Sikh dharm ke sansthapak aur pratham Guru the. Unhone ek ishwar, sangat-pangat (Langar) aur manav samanta ka updesh diya. Dasham Guru Gobind Singh Ji ka janm Patna Sahib (Bihar) me hua tha.'
+        hintHi: 'उनका जन्म 1469 में तलवंडी (ननकाना साहिब) में हुआ था।',
+        noteHi: 'गुरु नानक देव जी सिख धर्म के संस्थापक और प्रथम गुरु थे। उन्होंने एक ईश्वर, संगत-पंगत (लंगर) और मानव समानता का उपदेश दिया। दशम गुरु गोबिंद सिंह जी का जन्म पटना साहिब (बिहार) में हुआ था।'
       },
 
-      /* ===================== MODERN (10) ===================== */
+      /* ===================== आधुनिक काल (10) ===================== */
       {
         id: 'mod_01',
         era: 'modern',
-        qHi: 'Plassey ka yuddh 23 June 1757 ko kiske beech lada gaya tha?',
-        options: ['Siraj-ud-Daulah aur Robert Clive', 'Mir Qasim aur Hector Munro', 'Tipu Sultan aur Cornwallis', 'Shah Alam II aur Hastings'],
+        qHi: 'प्लासी का युद्ध 23 जून 1757 को किसके बीच लड़ा गया था?',
+        options: ['सिराजुद्दौला और रॉबर्ट क्लाइव', 'मीर क़ासिम और हेक्टर मुनरो', 'टीपू सुल्तान और कॉर्नवालिस', 'शाह आलम द्वितीय और हेस्टिंग्स'],
         ans: 0,
-        hintHi: 'Mir Jafar ke vishwasghat ke karan Bengal ke Nawab ki haar hui thi.',
-        noteHi: 'Plassey ka yuddh 23 June 1757 ko Bengal ke Nawab Siraj-ud-Daulah aur British senapati Robert Clive ke beech hua. Mir Jafar ke dhokhe se angrez jeete aur Bharat me British shasan ki neev padi.'
+        hintHi: 'मीर जाफ़र के विश्वासघात के कारण बंगाल के नवाब की हार हुई थी।',
+        noteHi: 'प्लासी का युद्ध 23 जून 1757 को बंगाल के नवाब सिराजुद्दौला और ब्रिटिश सेनापति रॉबर्ट क्लाइव के बीच हुआ। मीर जाफ़र के धोखे से अंग्रेज़ जीते और भारत में ब्रिटिश शासन की नींव पड़ी।'
       },
       {
         id: 'mod_02',
         era: 'modern',
-        qHi: 'Buxar ka nirnayak yuddh kis varsh hua tha?',
+        qHi: 'बक्सर का निर्णायक युद्ध किस वर्ष हुआ था?',
         options: ['1757', '1761', '1764', '1773'],
         ans: 2,
-        hintHi: 'Yeh Bihar ke Buxar me hua tha, jahan angrez senapati Hector Munro ki jeet hui.',
-        noteHi: 'Buxar ka yuddh 22 October 1764 ko British sena (Hector Munro) aur Mir Qasim, Shuja-ud-Daulah tatha Shah Alam II ki sanyukt sena ke beech hua. Iske baad 1765 ki Allahabad sandhi se angrezon ko Bengal-Bihar-Odisha ki Diwani mil gayi.'
+        hintHi: 'यह बिहार के बक्सर में हुआ था, जहाँ अंग्रेज़ सेनापति हेक्टर मुनरो की जीत हुई।',
+        noteHi: 'बक्सर का युद्ध 22 अक्टूबर 1764 को ब्रिटिश सेना (हेक्टर मुनरो) और मीर क़ासिम, शुजाउद्दौला तथा शाह आलम द्वितीय की संयुक्त सेना के बीच हुआ। इसके बाद 1765 की इलाहाबाद संधि से अंग्रेज़ों को बंगाल-बिहार-ओडिशा की दीवानी मिल गई।'
       },
       {
         id: 'mod_03',
         era: 'modern',
-        qHi: '1857 ke swatantrata sangram ki vidhivat shuruat 10 May 1857 ko kis shahar se hui thi?',
-        options: ['Jhansi', 'Meerut', 'Kanpur', 'Awadh'],
+        qHi: '1857 के स्वतंत्रता संग्राम की विधिवत शुरुआत 10 मई 1857 को किस शहर से हुई थी?',
+        options: ['झाँसी', 'मेरठ', 'कानपुर', 'अवध'],
         ans: 1,
-        hintHi: 'Yahan ke sipahiyon ne charbi wale kartoos se inkar karke Delhi ki taraf kooch kiya tha.',
-        noteHi: '1857 ki kranti ki pehli chingari Barrackpore me Mangal Pandey ne jalayi thi, par sangathit shuruat 10 May 1857 ko Meerut chhavni se hui. Agle hi din krantikariyon ne Delhi pahunchkar Bahadur Shah Zafar ko neta ghoshit kiya.'
+        hintHi: 'यहाँ के सिपाहियों ने चर्बी वाले कारतूस से इनकार करके दिल्ली की तरफ कूच किया था।',
+        noteHi: '1857 की क्रांति की पहली चिंगारी बैरकपुर में मंगल पांडे ने जलाई थी, पर संगठित शुरुआत 10 मई 1857 को मेरठ छावनी से हुई। अगले ही दिन क्रांतिकारियों ने दिल्ली पहुँचकर बहादुर शाह ज़फ़र को नेता घोषित किया।'
       },
       {
         id: 'mod_04',
         era: 'modern',
-        qHi: 'Bharatiya Rashtriya Congress (INC) ki sthapna 1885 me kahan hui thi?',
-        options: ['Calcutta', 'Delhi', 'Bombay (Mumbai)', 'Madras'],
+        qHi: 'भारतीय राष्ट्रीय कांग्रेस (INC) की स्थापना 1885 में कहाँ हुई थी?',
+        options: ['कलकत्ता', 'दिल्ली', 'बंबई (मुंबई)', 'मद्रास'],
         ans: 2,
-        hintHi: 'Gokuldas Tejpal Sanskrit College me A.O. Hume ke prayas se 72 pratinidhiyon ne bhag liya.',
-        noteHi: 'Bharatiya Rashtriya Congress ki sthapna 28 December 1885 ko Bombay me A.O. Hume ki pahal par hui thi. Iske pratham adhyaksh Womesh Chunder Bonnerjee (W.C. Bonnerjee) the.'
+        hintHi: 'गोकुलदास तेजपाल संस्कृत कॉलेज में ए. ओ. ह्यूम के प्रयास से 72 प्रतिनिधियों ने भाग लिया।',
+        noteHi: 'भारतीय राष्ट्रीय कांग्रेस की स्थापना 28 दिसंबर 1885 को बंबई में ए. ओ. ह्यूम की पहल पर हुई थी। इसके प्रथम अध्यक्ष व्योमेश चंद्र बनर्जी (डब्ल्यू. सी. बनर्जी) थे।'
       },
       {
         id: 'mod_05',
         era: 'modern',
-        qHi: 'Mahatma Gandhi ne Bharat me apna pehla Satyagraha andolan 1917 me kahan se shuru kiya?',
-        options: ['Kheda', 'Ahmedabad', 'Bardoli', 'Champaran'],
+        qHi: 'महात्मा गांधी ने भारत में अपना पहला सत्याग्रह आंदोलन 1917 में कहाँ से शुरू किया?',
+        options: ['खेड़ा', 'अहमदाबाद', 'बारडोली', 'चंपारण'],
         ans: 3,
-        hintHi: 'Yeh Bihar ke neel kisanon ki Tinkathia pratha ke khilaf tha.',
-        noteHi: '1917 ka Champaran Satyagraha Mahatma Gandhi ka Bharat me pehla safal satyagraha tha. Yahan angrez bagan malik kisanon se 3/20 bhaag zameen par neel ki kheti (Tinkathia pratha) karwate the, jise andolan ke baad samapt kiya gaya.'
+        hintHi: 'यह बिहार के नील किसानों की तिनकठिया प्रथा के खिलाफ़ था।',
+        noteHi: '1917 का चंपारण सत्याग्रह महात्मा गांधी का भारत में पहला सफल सत्याग्रह था। यहाँ अंग्रेज़ बागान मालिक किसानों से 3/20 भाग ज़मीन पर नील की खेती (तिनकठिया प्रथा) करवाते थे, जिसे आंदोलन के बाद समाप्त किया गया।'
       },
       {
         id: 'mod_06',
         era: 'modern',
-        qHi: 'Jallianwala Bagh hatyakand kis tarikh ko Amritsar me hua tha?',
-        options: ['13 April 1919', '15 August 1919', '5 February 1922', '23 March 1931'],
+        qHi: 'जलियाँवाला बाग हत्याकांड किस तारीख को अमृतसर में हुआ था?',
+        options: ['13 अप्रैल 1919', '15 अगस्त 1919', '5 फरवरी 1922', '23 मार्च 1931'],
         ans: 0,
-        hintHi: 'Us din Baisakhi ka tyohar tha aur General Dyer ne nihatthe logon par goli chalwayi thi.',
-        noteHi: '13 April 1919 ko Baisakhi ke din Amritsar ke Jallianwala Bagh me Rowlatt Act ke virodh me jutey logon par General Dyer ne andhadhund goli chalwayi. Iske virodh me Rabindranath Tagore ne apni "Knighthood" upadhi lauta di.'
+        hintHi: 'उस दिन बैसाखी का त्योहार था और जनरल डायर ने निहत्थे लोगों पर गोली चलवाई थी।',
+        noteHi: '13 अप्रैल 1919 को बैसाखी के दिन अमृतसर के जलियाँवाला बाग में रौलेट एक्ट के विरोध में जुटे लोगों पर जनरल डायर ने अंधाधुंध गोली चलवाई। इसके विरोध में रवींद्रनाथ टैगोर ने अपनी "नाइटहुड" उपाधि लौटा दी।'
       },
       {
         id: 'mod_07',
         era: 'modern',
-        qHi: 'Kis ghatna ke karan Mahatma Gandhi ne 1922 me Asahyog Andolan (Non-Cooperation) wapas le liya?',
-        options: ['Kakori Kand', 'Chauri-Chaura Kand', 'Simon Commission', 'Lahore Adhiveshan'],
+        qHi: 'किस घटना के कारण महात्मा गांधी ने 1922 में असहयोग आंदोलन वापस ले लिया?',
+        options: ['काकोरी कांड', 'चौरी-चौरा कांड', 'साइमन कमीशन', 'लाहौर अधिवेशन'],
         ans: 1,
-        hintHi: 'Yeh Gorakhpur (Uttar Pradesh) me 4-5 February 1922 ko hua tha.',
-        noteHi: 'February 1922 me Gorakhpur ke Chauri-Chaura me ugra bheed ne ek police thane me aag laga di jisme 22 policekarmi maare gaye. Hinsa se dukhi hokar Gandhiji ne 12 February 1922 ko Asahyog Andolan sthagit kar diya.'
+        hintHi: 'यह गोरखपुर (उत्तर प्रदेश) में 4-5 फरवरी 1922 को हुआ था।',
+        noteHi: 'फरवरी 1922 में गोरखपुर के चौरी-चौरा में उग्र भीड़ ने एक पुलिस थाने में आग लगा दी जिसमें 22 पुलिसकर्मी मारे गए। हिंसा से दुखी होकर गांधीजी ने 12 फरवरी 1922 को असहयोग आंदोलन स्थगित कर दिया।'
       },
       {
         id: 'mod_08',
         era: 'modern',
-        qHi: 'Mahatma Gandhi ne 12 March 1930 ko Sabarmati Ashram se Dandi March kis andolan ke liye shuru kiya?',
-        options: ['Bharat Chhodo Andolan', 'Savinay Avagya Andolan (Civil Disobedience)', 'Swadeshi Andolan', 'Khilafat Andolan'],
+        qHi: 'महात्मा गांधी ने 12 मार्च 1930 को साबरमती आश्रम से दांडी मार्च किस आंदोलन के लिए शुरू किया?',
+        options: ['भारत छोड़ो आंदोलन', 'सविनय अवज्ञा आंदोलन', 'स्वदेशी आंदोलन', 'ख़िलाफ़त आंदोलन'],
         ans: 1,
-        hintHi: '6 April 1930 ko Dandi tat par namak banakar namak kanoon toda gaya.',
-        noteHi: '12 March 1930 ko Gandhiji ne 78 anuyayiyon ke saath 24 din ki Dandi Yatra shuru ki aur 6 April 1930 ko namak kanoon tod diya. Isi ke saath poore desh me Savinay Avagya Andolan (Civil Disobedience Movement) prarambh hua.'
+        hintHi: '6 अप्रैल 1930 को दांडी तट पर नमक बनाकर नमक क़ानून तोड़ा गया।',
+        noteHi: '12 मार्च 1930 को गांधीजी ने 78 अनुयायियों के साथ 24 दिन की दांडी यात्रा शुरू की और 6 अप्रैल 1930 को नमक क़ानून तोड़ दिया। इसी के साथ पूरे देश में सविनय अवज्ञा आंदोलन प्रारंभ हुआ।'
       },
       {
         id: 'mod_09',
         era: 'modern',
-        qHi: '"Karo ya Maro" (Do or Die) ka prasiddh naara kis andolan me diya gaya tha?',
-        options: ['Asahyog Andolan 1920', 'Bharat Chhodo Andolan 1942', 'Home Rule 1916', 'Swadeshi 1905'],
+        qHi: '"करो या मरो" का प्रसिद्ध नारा किस आंदोलन में दिया गया था?',
+        options: ['असहयोग आंदोलन 1920', 'भारत छोड़ो आंदोलन 1942', 'होम रूल 1916', 'स्वदेशी 1905'],
         ans: 1,
-        hintHi: 'Yeh 8 August 1942 ko Bombay ke Gowalia Tank maidan se shuru hua tha.',
-        noteHi: '8 August 1942 ko Bharat Chhodo Andolan (Quit India Movement) ke prastav ke samay Mahatma Gandhi ne "Karo ya Maro" ka naara diya. Yeh angrezi shasan ke khilaf sabse vyapak antim jan-andolan tha.'
+        hintHi: 'यह 8 अगस्त 1942 को बंबई के ग्वालिया टैंक मैदान से शुरू हुआ था।',
+        noteHi: '8 अगस्त 1942 को भारत छोड़ो आंदोलन के प्रस्ताव के समय महात्मा गांधी ने "करो या मरो" का नारा दिया। यह अंग्रेज़ी शासन के खिलाफ़ सबसे व्यापक अंतिम जन-आंदोलन था।'
       },
       {
         id: 'mod_10',
         era: 'modern',
-        qHi: 'Bharatiya Samvidhan Sabha ki Praroop Samiti (Drafting Committee) ke adhyaksh kaun the?',
-        options: ['Dr. Rajendra Prasad', 'Jawaharlal Nehru', 'Dr. B.R. Ambedkar', 'Sardar Vallabhbhai Patel'],
+        qHi: 'भारतीय संविधान सभा की प्रारूप समिति (ड्राफ्टिंग कमेटी) के अध्यक्ष कौन थे?',
+        options: ['डॉ. राजेंद्र प्रसाद', 'जवाहरलाल नेहरू', 'डॉ. भीमराव आंबेडकर', 'सरदार वल्लभभाई पटेल'],
         ans: 2,
-        hintHi: 'Unhe Bharatiya Samvidhan ka Janak (Architect of Constitution) kaha jata hai.',
-        noteHi: 'Dr. Bhimrao Ambedkar Samvidhan ki Praroop Samiti ke adhyaksh the, jabki Dr. Rajendra Prasad Samvidhan Sabha ke sthayi adhyaksh the. Hamara Samvidhan 26 November 1949 ko angikrit hua aur 26 January 1950 ko laagu hua.'
+        hintHi: 'उन्हें भारतीय संविधान का जनक कहा जाता है।',
+        noteHi: 'डॉ. भीमराव आंबेडकर संविधान की प्रारूप समिति के अध्यक्ष थे, जबकि डॉ. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे। हमारा संविधान 26 नवंबर 1949 को अंगीकृत हुआ और 26 जनवरी 1950 को लागू हुआ।'
       },
 
-      /* ===================== BIHAR SPECIAL (10) ===================== */
+      /* ===================== बिहार विशेष (10) ===================== */
       {
         id: 'bih_01',
         era: 'bihar',
-        qHi: '1857 ki kranti me Bihar (Jagdishpur, Arrah) ka netritva kis veer yoddha ne kiya tha?',
-        options: ['Birsa Munda', 'Veer Kunwar Singh', 'Peer Ali', 'Sahajanand Saraswati'],
+        qHi: '1857 की क्रांति में बिहार (जगदीशपुर, आरा) का नेतृत्व किस वीर योद्धा ने किया था?',
+        options: ['बिरसा मुंडा', 'वीर कुँवर सिंह', 'पीर अली', 'सहजानंद सरस्वती'],
         ans: 1,
-        hintHi: '80 varsh ki umr me bhi unhone angrezi sena ko kayi morchon par haraya tha.',
-        noteHi: 'Babu Veer Kunwar Singh Jagdishpur (Bhojpur, Bihar) ke zamindar the, jinhone 80 varsh ki aayu me 1857 kranti ka adbhut netritva kiya. Unki veerta ke karan Bihar me har saal 23 April ko Vijayotsav manaya jata hai.'
+        hintHi: '80 वर्ष की उम्र में भी उन्होंने अंग्रेज़ी सेना को कई मोर्चों पर हराया था।',
+        noteHi: 'बाबू वीर कुँवर सिंह जगदीशपुर (भोजपुर, बिहार) के ज़मींदार थे, जिन्होंने 80 वर्ष की आयु में 1857 की क्रांति का अद्भुत नेतृत्व किया। उनकी वीरता के कारण बिहार में हर साल 23 अप्रैल को विजयोत्सव मनाया जाता है।'
       },
       {
         id: 'bih_02',
         era: 'bihar',
-        qHi: 'Pataliputra (vartaman Patna) nagar ki sthapna kis shasak ne ki thi?',
-        options: ['Bimbisara', 'Udayin', 'Ashoka', 'Chandragupta Maurya'],
+        qHi: 'पाटलिपुत्र (वर्तमान पटना) नगर की स्थापना किस शासक ने की थी?',
+        options: ['बिंबिसार', 'उदायिन', 'अशोक', 'चंद्रगुप्त मौर्य'],
         ans: 1,
-        hintHi: 'Ve Haryanka vansh ke shasak Ajatashatru ke putra the.',
-        noteHi: 'Haryanka vansh ke shasak Udayin ne Ganga aur Son nadiyon ke sangam par Pataliputra nagar basaya aur apni rajdhani Rajgriha se yahan sthanantarit ki. Baad me yeh Maurya aur Gupta samrajyon ki mahan rajdhani bana.'
+        hintHi: 'वे हर्यंक वंश के शासक अजातशत्रु के पुत्र थे।',
+        noteHi: 'हर्यंक वंश के शासक उदायिन ने गंगा और सोन नदियों के संगम पर पाटलिपुत्र नगर बसाया और अपनी राजधानी राजगृह से यहाँ स्थानांतरित की। बाद में यह मौर्य और गुप्त साम्राज्यों की महान राजधानी बना।'
       },
       {
         id: 'bih_03',
         era: 'bihar',
-        qHi: 'Mahatma Gandhi ko Champaran aane ka nimantran kis Bihar ke kisan neta ne diya tha?',
-        options: ['Raj Kumar Shukla', 'Anugrah Narayan Sinha', 'Shri Krishna Sinha', 'Mazharul Haque'],
+        qHi: 'महात्मा गांधी को चंपारण आने का निमंत्रण बिहार के किस किसान नेता ने दिया था?',
+        options: ['राजकुमार शुक्ल', 'अनुग्रह नारायण सिन्हा', 'श्रीकृष्ण सिंह', 'मज़हरुल हक़'],
         ans: 0,
-        hintHi: 'Unhone 1916 ke Lucknow Congress adhiveshan me Gandhiji se mulakat ki thi.',
-        noteHi: 'Champaran ke kisan Raj Kumar Shukla ne 1916 ke Lucknow adhiveshan me Gandhiji ko neel kisanon ki durdasha batayi aur unhe Bihar aane ke liye raazi kiya. Unhi ke prayas se 1917 ka aitihasik Champaran Satyagraha sambhav hua.'
+        hintHi: 'उन्होंने 1916 के लखनऊ कांग्रेस अधिवेशन में गांधीजी से मुलाक़ात की थी।',
+        noteHi: 'चंपारण के किसान राजकुमार शुक्ल ने 1916 के लखनऊ अधिवेशन में गांधीजी को नील किसानों की दुर्दशा बताई और उन्हें बिहार आने के लिए राज़ी किया। उन्हीं के प्रयास से 1917 का ऐतिहासिक चंपारण सत्याग्रह संभव हुआ।'
       },
       {
         id: 'bih_04',
         era: 'bihar',
-        qHi: 'Bhagalpur ke paas sthit prachin Vikramshila Vishwavidyalaya ki sthapna kisne ki thi?',
-        options: ['Kumaragupta', 'Dharmapala', 'Gopala', 'Devapala'],
+        qHi: 'भागलपुर के पास स्थित प्राचीन विक्रमशिला विश्वविद्यालय की स्थापना किसने की थी?',
+        options: ['कुमारगुप्त', 'धर्मपाल', 'गोपाल', 'देवपाल'],
         ans: 1,
-        hintHi: 'Ve Pala vansh ke sabse prasiddh shasak the.',
-        noteHi: 'Vikramshila Vishwavidyalaya ki sthapna 8vin-9vin shatabdi me Pala vansh ke shasak Dharmapala ne karwayi thi. Yeh Bihar ke Bhagalpur zile (Antichak) me sthit tha aur Vajrayana Bauddh shiksha ka bada kendra tha.'
+        hintHi: 'वे पाल वंश के सबसे प्रसिद्ध शासक थे।',
+        noteHi: 'विक्रमशिला विश्वविद्यालय की स्थापना आठवीं-नौवीं शताब्दी में पाल वंश के शासक धर्मपाल ने करवाई थी। यह बिहार के भागलपुर ज़िले (अंतीचक) में स्थित था और वज्रयान बौद्ध शिक्षा का बड़ा केंद्र था।'
       },
       {
         id: 'bih_05',
         era: 'bihar',
-        qHi: 'Patna ke prasiddh "Golghar" ka nirman 1786 me kis uddeshya se karwaya gaya tha?',
-        options: ['Sainya qila banane ke liye', 'Anaaj bhandaran (Granary) ke liye', 'Rajmahal ke roop me', 'Shiksha kendra ke liye'],
+        qHi: 'पटना के प्रसिद्ध "गोलघर" का निर्माण 1786 में किस उद्देश्य से करवाया गया था?',
+        options: ['सैन्य किला बनाने के लिए', 'अनाज भंडारण के लिए', 'राजमहल के रूप में', 'शिक्षा केंद्र के लिए'],
         ans: 1,
-        hintHi: '1770 ke bhishan akaal ke baad Captain John Garstin ne ise design kiya tha.',
-        noteHi: 'Patna ke Golghar ka nirman 1786 me Captain John Garstin ne British fauj aur janta ke liye anaaj surakshit rakhne (granary) ke uddeshya se karwaya tha. Isme 145 seedhiyan hain aur yeh bina stambh (pillarless) stupa aakar me bana hai.'
+        hintHi: '1770 के भीषण अकाल के बाद कैप्टन जॉन गार्स्टिन ने इसे डिज़ाइन किया था।',
+        noteHi: 'पटना के गोलघर का निर्माण 1786 में कैप्टन जॉन गार्स्टिन ने ब्रिटिश फौज और जनता के लिए अनाज सुरक्षित रखने के उद्देश्य से करवाया था। इसमें 145 सीढ़ियाँ हैं और यह बिना स्तंभ के स्तूप आकार में बना है।'
       },
       {
         id: 'bih_06',
         era: 'bihar',
-        qHi: 'Bihar Diwas har varsh kis tarikh ko manaya jata hai?',
-        options: ['15 November', '26 January', '22 March', '1 April'],
+        qHi: 'बिहार दिवस हर वर्ष किस तारीख को मनाया जाता है?',
+        options: ['15 नवंबर', '26 जनवरी', '22 मार्च', '1 अप्रैल'],
         ans: 2,
-        hintHi: 'Isi din 1912 me Bengal Presidency se alag hokar Bihar prant ka gathan hua tha.',
-        noteHi: '22 March 1912 ko angrezon ne Bengal se alag karke Bihar (aur Odisha) prant ka gathan kiya tha. Isi aitihasik din ki yaad me har varsh 22 March ko Bihar Diwas manaya jata hai.'
+        hintHi: 'इसी दिन 1912 में बंगाल प्रेसीडेंसी से अलग होकर बिहार प्रांत का गठन हुआ था।',
+        noteHi: '22 मार्च 1912 को अंग्रेज़ों ने बंगाल से अलग करके बिहार (और ओडिशा) प्रांत का गठन किया था। इसी ऐतिहासिक दिन की याद में हर वर्ष 22 मार्च को बिहार दिवस मनाया जाता है।'
       },
       {
         id: 'bih_07',
         era: 'bihar',
-        qHi: 'Bharat ke pratham Rashtrapati Dr. Rajendra Prasad ka janm Bihar ke kis zile me hua tha?',
-        options: ['Patna', 'Siwan (Ziradei)', 'Rohtas', 'Nalanda'],
+        qHi: 'भारत के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद का जन्म बिहार के किस ज़िले में हुआ था?',
+        options: ['पटना', 'सीवान (ज़ीरादेई)', 'रोहतास', 'नालंदा'],
         ans: 1,
-        hintHi: 'Unke gaanv ka naam Ziradei hai aur unhe "Deshratna" kaha jata hai.',
-        noteHi: 'Dr. Rajendra Prasad ka janm 3 December 1884 ko Bihar ke Siwan zile ke Ziradei gaanv me hua tha. Ve Samvidhan Sabha ke sthayi adhyaksh aur Bharat ke lagatar do baar Rashtrapati rahne wale ekmatra neta hain.'
+        hintHi: 'उनके गाँव का नाम ज़ीरादेई है और उन्हें "देशरत्न" कहा जाता है।',
+        noteHi: 'डॉ. राजेंद्र प्रसाद का जन्म 3 दिसंबर 1884 को बिहार के सीवान ज़िले के ज़ीरादेई गाँव में हुआ था। वे संविधान सभा के स्थायी अध्यक्ष और भारत के लगातार दो बार राष्ट्रपति रहने वाले एकमात्र नेता हैं।'
       },
       {
         id: 'bih_08',
         era: 'bihar',
-        qHi: '1974 me "Sampoorna Kranti" (Total Revolution) ka aahwan kis mahan neta ne Patna ke Gandhi Maidan se kiya?',
-        options: ['Karpoori Thakur', 'Jayaprakash Narayan', 'Ram Manohar Lohia', 'Shri Krishna Sinha'],
+        qHi: '1974 में "संपूर्ण क्रांति" का आह्वान किस महान नेता ने पटना के गांधी मैदान से किया?',
+        options: ['कर्पूरी ठाकुर', 'जयप्रकाश नारायण', 'राम मनोहर लोहिया', 'श्रीकृष्ण सिंह'],
         ans: 1,
-        hintHi: 'Unhe sneh se "Loknayak" kaha jata hai aur Bharat Ratna se sammanit kiya gaya.',
-        noteHi: 'Loknayak Jayaprakash Narayan (JP) ne 5 June 1974 ko Patna ke Gandhi Maidan se bhrashtachar aur tanashahi ke khilaf Sampoorna Kranti ka aahwan kiya. Unke andolan ne Bharatiya loktantra ko nayi disha di.'
+        hintHi: 'उन्हें स्नेह से "लोकनायक" कहा जाता है और भारत रत्न से सम्मानित किया गया।',
+        noteHi: 'लोकनायक जयप्रकाश नारायण (जेपी) ने 5 जून 1974 को पटना के गांधी मैदान से भ्रष्टाचार और तानाशाही के खिलाफ़ संपूर्ण क्रांति का आह्वान किया। उनके आंदोलन ने भारतीय लोकतंत्र को नई दिशा दी।'
       },
       {
         id: 'bih_09',
         era: 'bihar',
-        qHi: 'Sher Shah Suri ka vishal ashtakoniya maqbara Bihar ke kis shahar me sthit hai?',
-        options: ['Rajgir', 'Sasaram (Rohtas)', 'Gaya', 'Munger'],
+        qHi: 'शेरशाह सूरी का विशाल अष्टकोणीय मकबरा बिहार के किस शहर में स्थित है?',
+        options: ['राजगीर', 'सासाराम (रोहतास)', 'गया', 'मुंगेर'],
         ans: 1,
-        hintHi: 'Yeh Kaimur pahadiyon ke paas Rohtas zile ka mukhyalaya hai.',
-        noteHi: 'Sher Shah Suri ka pratishthit laal balua patthar se bana maqbara Bihar ke Rohtas zile ke Sasaram shahar me ek kritrim jheel ke beech sthit hai. Ise Indo-Islamic vastukala ka behtareen namuna mana jata hai.'
+        hintHi: 'यह कैमूर पहाड़ियों के पास रोहतास ज़िले का मुख्यालय है।',
+        noteHi: 'शेरशाह सूरी का प्रतिष्ठित लाल बलुआ पत्थर से बना मकबरा बिहार के रोहतास ज़िले के सासाराम शहर में एक कृत्रिम झील के बीच स्थित है। इसे इंडो-इस्लामिक वास्तुकला का बेहतरीन नमूना माना जाता है।'
       },
       {
         id: 'bih_10',
         era: 'bihar',
-        qHi: 'Swatantra Bihar ke pratham Mukhyamantri kaun the, jinhe "Bihar Kesari" bhi kaha jata hai?',
-        options: ['Anugrah Narayan Sinha', 'Shri Krishna Sinha', 'Bhola Paswan Shastri', 'Bindeshwari Dubey'],
+        qHi: 'स्वतंत्र बिहार के प्रथम मुख्यमंत्री कौन थे, जिन्हें "बिहार केसरी" भी कहा जाता है?',
+        options: ['अनुग्रह नारायण सिन्हा', 'श्रीकृष्ण सिंह', 'भोला पासवान शास्त्री', 'बिंदेश्वरी दुबे'],
         ans: 1,
-        hintHi: 'Ve 1946 se 1961 tak Bihar ke mukhyamantri rahe aur zamindari unmoolan me aage the.',
-        noteHi: 'Dr. Shri Krishna Sinha (Shri Babu) azaad Bihar ke pratham Mukhyamantri the, jinhe "Bihar Kesari" ke naam se jana jata hai. Unke saath Dr. Anugrah Narayan Sinha (Bihar Vibhuti) pratham Up-Mukhyamantri aur Vitta Mantri bane.'
+        hintHi: 'वे 1946 से 1961 तक बिहार के मुख्यमंत्री रहे और ज़मींदारी उन्मूलन में आगे थे।',
+        noteHi: 'डॉ. श्रीकृष्ण सिंह (श्रीबाबू) आज़ाद बिहार के प्रथम मुख्यमंत्री थे, जिन्हें "बिहार केसरी" के नाम से जाना जाता है। उनके साथ डॉ. अनुग्रह नारायण सिन्हा (बिहार विभूति) प्रथम उप-मुख्यमंत्री और वित्त मंत्री बने।'
       }
     ],
 
     oneLiners: [
-      /* Ancient (6) */
-      { id: 'ol_01', era: 'ancient', title: 'Lothal Dockyard', lines: ['Lothal Gujarat me Bhogava nadi ke kinare Sindhu Sabhyata ka pramukh bandargah tha.', 'Yahan pakki eenton ka vishal godi-bada mila hai.'] },
-      { id: 'ol_02', era: 'ancient', title: 'Rigveda & Gayatri Mantra', lines: ['Rigveda sabse prachin Ved hai jisme 10 mandal aur 1028 sukt hain.', 'Gayatri Mantra iske teesre mandal me Vishwamitra dwara rachit hai.'] },
-      { id: 'ol_03', era: 'ancient', title: 'Gautam Buddha — 4 Mukhya Sthal', lines: ['Janm Lumbini me, gyan Bodh Gaya me, pratham updesh Sarnath me aur mahaparinirvana Kushinagar me hua.', 'In charon sthanon ko yaad rakhna exam me har baar kaam aata hai.'] },
-      { id: 'ol_04', era: 'ancient', title: 'Kalinga Yuddh 261 BCE', lines: ['Samrat Ashoka ne 261 Eesa Purv me Kalinga par vijay paayi aur phir yuddh tyag diya.', 'Iska varnan Ashoka ke 13ven brihat shilalekh me milta hai.'] },
-      { id: 'ol_05', era: 'ancient', title: 'Kautilya & Megasthenes', lines: ['Kautilya ne rajneeti par Arthashastra likha aur Megasthenes ne Maurya samaj par Indica likhi.', 'Dono Chandragupta Maurya ke kaal se jude hain.'] },
-      { id: 'ol_06', era: 'ancient', title: 'Nalanda & Samudragupta', lines: ['Gupta shasak Kumaragupta I ne Nalanda Vishwavidyalaya banwaya.', 'Samudragupta ko unki vijayon ke karan Bharat ka Napoleon kaha jata hai.'] },
+      /* प्राचीन (6) */
+      { id: 'ol_01', era: 'ancient', title: 'लोथल बंदरगाह (गोदीबाड़ा)', lines: ['लोथल गुजरात में भोगवा नदी के किनारे सिंधु सभ्यता का प्रमुख बंदरगाह था।', 'यहाँ पक्की ईंटों का विशाल गोदीबाड़ा मिला है।'] },
+      { id: 'ol_02', era: 'ancient', title: 'ऋग्वेद एवं गायत्री मंत्र', lines: ['ऋग्वेद सबसे प्राचीन वेद है जिसमें 10 मंडल और 1028 सूक्त हैं।', 'गायत्री मंत्र इसके तीसरे मंडल में विश्वामित्र द्वारा रचित है।'] },
+      { id: 'ol_03', era: 'ancient', title: 'गौतम बुद्ध — 4 मुख्य स्थल', lines: ['जन्म लुंबिनी में, ज्ञान बोधगया में, प्रथम उपदेश सारनाथ में और महापरिनिर्वाण कुशीनगर में हुआ।', 'इन चारों स्थानों को याद रखना परीक्षा में हर बार काम आता है।'] },
+      { id: 'ol_04', era: 'ancient', title: 'कलिंग युद्ध (261 ईसा पूर्व)', lines: ['सम्राट अशोक ने 261 ईसा पूर्व में कलिंग पर विजय पाई और फिर युद्ध त्याग दिया।', 'इसका वर्णन अशोक के 13वें बृहत् शिलालेख में मिलता है।'] },
+      { id: 'ol_05', era: 'ancient', title: 'कौटिल्य एवं मेगस्थनीज़', lines: ['कौटिल्य ने राजनीति पर अर्थशास्त्र लिखा और मेगस्थनीज़ ने मौर्य समाज पर इंडिका लिखी।', 'दोनों चंद्रगुप्त मौर्य के काल से जुड़े हैं।'] },
+      { id: 'ol_06', era: 'ancient', title: 'नालंदा एवं समुद्रगुप्त', lines: ['गुप्त शासक कुमारगुप्त प्रथम ने नालंदा विश्वविद्यालय बनवाया।', 'समुद्रगुप्त को उनकी विजयों के कारण भारत का नेपोलियन कहा जाता है।'] },
 
-      /* Medieval (6) */
-      { id: 'ol_07', era: 'medieval', title: 'Panipat ke 3 Yuddh', lines: ['Pehla Panipat 1526 (Babur vs Ibrahim Lodi), doosra 1556 (Akbar vs Hemu) aur teesra 1761 (Maratha vs Abdali).', 'Yeh teeno varsh exam ke super-hit sawal hain.'] },
-      { id: 'ol_08', era: 'medieval', title: 'Sher Shah Suri Sudhar', lines: ['Sher Shah Suri ne Grand Trunk Road banwayi, Rupiya sikka chalwaya aur Patta-Qabuliyat bhumi vyavastha shuru ki.', 'Unka maqbara Sasaram (Rohtas) me hai.'] },
-      { id: 'ol_09', era: 'medieval', title: 'Akbar — Din-i-Ilahi 1582', lines: ['Akbar ne 1582 me Din-i-Ilahi chalaya aur 1575 me Fatehpur Sikri me Ibadatkhana banwaya.', 'Abul Fazl ne Akbarnama aur Ain-i-Akbari likhi.'] },
-      { id: 'ol_10', era: 'medieval', title: 'Vijayanagara 1336', lines: ['Harihara aur Bukka ne 1336 me Vijayanagara samrajya ki sthapna ki jiski rajdhani Hampi thi.', 'Krishnadevaraya is samrajya ke sabse prasiddh shasak the.'] },
-      { id: 'ol_11', era: 'medieval', title: 'Shivaji Maharaj — Raigad 1674', lines: ['Chhatrapati Shivaji Maharaj ka rajyabhishek 1674 me Raigad kile me hua.', 'Unhone prashasan ke liye Ashtapradhan mantriparishad banayi.'] },
-      { id: 'ol_12', era: 'medieval', title: 'Alauddin Khalji Market Control', lines: ['Alauddin Khalji ne bazar niyantran pranali aur sainikon ki daag-huliya pratha shuru ki.', 'Qutb Minar Aibak ne shuru aur Iltutmish ne poora karwaya.'] },
+      /* मध्यकाल (6) */
+      { id: 'ol_07', era: 'medieval', title: 'पानीपत के 3 प्रमुख युद्ध', lines: ['पहला पानीपत 1526 (बाबर बनाम इब्राहिम लोदी), दूसरा 1556 (अकबर बनाम हेमू) और तीसरा 1761 (मराठा बनाम अब्दाली)।', 'ये तीनों वर्ष परीक्षा के सबसे महत्वपूर्ण सवाल हैं।'] },
+      { id: 'ol_08', era: 'medieval', title: 'शेरशाह सूरी के सुधार', lines: ['शेरशाह सूरी ने ग्रैंड ट्रंक रोड बनवाई, रुपया सिक्का चलवाया और पट्टा-क़बूलियत भूमि व्यवस्था शुरू की।', 'उनका मकबरा सासाराम (रोहतास) में है।'] },
+      { id: 'ol_09', era: 'medieval', title: 'अकबर — दीन-ए-इलाही (1582)', lines: ['अकबर ने 1582 में दीन-ए-इलाही चलाया और 1575 में फतेहपुर सीकरी में इबादतखाना बनवाया।', 'अबुल फ़ज़ल ने अकबरनामा और आइन-ए-अकबरी लिखी।'] },
+      { id: 'ol_10', era: 'medieval', title: 'विजयनगर साम्राज्य (1336)', lines: ['हरिहर और बुक्का ने 1336 में विजयनगर साम्राज्य की स्थापना की जिसकी राजधानी हम्पी थी।', 'कृष्णदेवराय इस साम्राज्य के सबसे प्रसिद्ध शासक थे।'] },
+      { id: 'ol_11', era: 'medieval', title: 'शिवाजी महाराज — रायगढ़ (1674)', lines: ['छत्रपति शिवाजी महाराज का राज्याभिषेक 1674 में रायगढ़ किले में हुआ।', 'उन्होंने प्रशासन के लिए अष्टप्रधान मंत्रिपरिषद बनाई।'] },
+      { id: 'ol_12', era: 'medieval', title: 'अलाउद्दीन खिलजी बाज़ार नियंत्रण', lines: ['अलाउद्दीन खिलजी ने बाज़ार नियंत्रण प्रणाली और सैनिकों की दाग-हुलिया प्रथा शुरू की।', 'क़ुतुब मीनार ऐबक ने शुरू और इल्तुतमिश ने पूरा करवाया।'] },
 
-      /* Modern (6) */
-      { id: 'ol_13', era: 'modern', title: 'Plassey 1757 & Buxar 1764', lines: ['1757 Plassey me Robert Clive ne Siraj-ud-Daulah ko haraya aur 1764 Buxar me Hector Munro ne sanyukt sena ko.', 'Buxar ke baad angrez Bharat ke vastavik shasak ban gaye.'] },
-      { id: 'ol_14', era: 'modern', title: '1857 Kranti ki Shuruat', lines: ['10 May 1857 ko Meerut se vidhivat kranti shuru hui aur Barrackpore me Mangal Pandey ne pehla vidroh kiya.', 'Delhi me Bahadur Shah Zafar aur Jhansi me Rani Lakshmibai ne morcha sambhala.'] },
-      { id: 'ol_15', era: 'modern', title: 'Congress Sthapna 1885', lines: ['28 December 1885 ko Bombay me A.O. Hume ke prayas se Bharatiya Rashtriya Congress bani.', 'Pratham adhyaksh W.C. Bonnerjee the.'] },
-      { id: 'ol_16', era: 'modern', title: 'Gandhi Yug Timeline', lines: ['1917 Champaran, 1920 Asahyog, 1930 Dandi March (Savinay Avagya) aur 1942 Bharat Chhodo Andolan.', 'In chaar varshon ka kram yaad rakhne se 5+ MCQ pakke ho jate hain.'] },
-      { id: 'ol_17', era: 'modern', title: 'Jallianwala Bagh 1919', lines: ['13 April 1919 ko Amritsar me General Dyer ne goli chalwayi thi.', 'Virodh me Rabindranath Tagore ne Knighthood aur Gandhiji ne Kaiser-i-Hind upadhi lauta di.'] },
-      { id: 'ol_18', era: 'modern', title: 'Samvidhan Nirman', lines: ['Praroop Samiti ke adhyaksh Dr. B.R. Ambedkar aur Samvidhan Sabha ke sthayi adhyaksh Dr. Rajendra Prasad the.', '26 November 1949 ko angikrit aur 26 January 1950 ko laagu hua.'] },
+      /* आधुनिक (6) */
+      { id: 'ol_13', era: 'modern', title: 'प्लासी (1757) एवं बक्सर (1764)', lines: ['1757 प्लासी में रॉबर्ट क्लाइव ने सिराजुद्दौला को हराया और 1764 बक्सर में हेक्टर मुनरो ने संयुक्त सेना को।', 'बक्सर के बाद अंग्रेज़ भारत के वास्तविक शासक बन गए।'] },
+      { id: 'ol_14', era: 'modern', title: '1857 क्रांति की शुरुआत', lines: ['10 मई 1857 को मेरठ से विधिवत क्रांति शुरू हुई और बैरकपुर में मंगल पांडे ने पहला विद्रोह किया।', 'दिल्ली में बहादुर शाह ज़फ़र और झाँसी में रानी लक्ष्मीबाई ने मोर्चा सँभाला।'] },
+      { id: 'ol_15', era: 'modern', title: 'कांग्रेस स्थापना (1885)', lines: ['28 दिसंबर 1885 को बंबई में ए. ओ. ह्यूम के प्रयास से भारतीय राष्ट्रीय कांग्रेस बनी।', 'इसके प्रथम अध्यक्ष डब्ल्यू. सी. बनर्जी थे।'] },
+      { id: 'ol_16', era: 'modern', title: 'गांधी युग समय-रेखा', lines: ['1917 चंपारण, 1920 असहयोग, 1930 दांडी मार्च (सविनय अवज्ञा) और 1942 भारत छोड़ो आंदोलन।', 'इन चार वर्षों का क्रम याद रखने से 5 से अधिक वस्तुनिष्ठ प्रश्न पक्के हो जाते हैं।'] },
+      { id: 'ol_17', era: 'modern', title: 'जलियाँवाला बाग (1919)', lines: ['13 अप्रैल 1919 को अमृतसर में जनरल डायर ने गोली चलवाई थी।', 'विरोध में रवींद्रनाथ टैगोर ने नाइटहुड और गांधीजी ने कैसर-ए-हिंद उपाधि लौटा दी।'] },
+      { id: 'ol_18', era: 'modern', title: 'संविधान निर्माण', lines: ['प्रारूप समिति के अध्यक्ष डॉ. भीमराव आंबेडकर और संविधान सभा के स्थायी अध्यक्ष डॉ. राजेंद्र प्रसाद थे।', '26 नवंबर 1949 को अंगीकृत और 26 जनवरी 1950 को लागू हुआ।'] },
 
-      /* Bihar (6) */
-      { id: 'ol_19', era: 'bihar', title: 'Pataliputra & Vikramshila', lines: ['Udayin ne Ganga-Son sangam par Pataliputra basaya tha.', 'Pala shasak Dharmapala ne Bhagalpur me Vikramshila Vishwavidyalaya ki sthapna ki.'] },
-      { id: 'ol_20', era: 'bihar', title: 'Veer Kunwar Singh 1857', lines: ['Jagdishpur ke Babu Veer Kunwar Singh ne 80 varsh ki umr me 1857 kranti me Bihar ka netritva kiya.', '23 April ko Bihar me Vijayotsav manaya jata hai.'] },
-      { id: 'ol_21', era: 'bihar', title: 'Champaran & Raj Kumar Shukla', lines: ['1916 Lucknow adhiveshan me Raj Kumar Shukla ne Gandhiji ko Champaran bulaya.', '1917 ke andolan ne Tinkathia (3/20 neel kheti) pratha ko khatam kiya.'] },
-      { id: 'ol_22', era: 'bihar', title: 'Golghar 1786 & Bihar Diwas', lines: ['Patna ka Golghar 1786 me Captain John Garstin ne anaaj bhandaran ke liye banwaya.', '22 March 1912 ko Bihar Bengal se alag hokar naya prant bana.'] },
-      { id: 'ol_23', era: 'bihar', title: 'Dr. Rajendra Prasad & Shri Babu', lines: ['Deshratna Dr. Rajendra Prasad (Ziradei, Siwan) Bharat ke pratham Rashtrapati the.', 'Bihar Kesari Dr. Shri Krishna Sinha azaad Bihar ke pratham Mukhyamantri the.'] },
-      { id: 'ol_24', era: 'bihar', title: 'JP & Sampoorna Kranti 1974', lines: ['Loknayak Jayaprakash Narayan ne 5 June 1974 ko Patna Gandhi Maidan se Sampoorna Kranti ka naara diya.', 'Sasaram ka Sher Shah Suri maqbara Rohtas zile ki shaan hai.'] }
+      /* बिहार (6) */
+      { id: 'ol_19', era: 'bihar', title: 'पाटलिपुत्र एवं विक्रमशिला', lines: ['उदायिन ने गंगा-सोन संगम पर पाटलिपुत्र बसाया था।', 'पाल शासक धर्मपाल ने भागलपुर में विक्रमशिला विश्वविद्यालय की स्थापना की।'] },
+      { id: 'ol_20', era: 'bihar', title: 'वीर कुँवर सिंह (1857)', lines: ['जगदीशपुर के बाबू वीर कुँवर सिंह ने 80 वर्ष की उम्र में 1857 क्रांति में बिहार का नेतृत्व किया।', '23 अप्रैल को बिहार में विजयोत्सव मनाया जाता है।'] },
+      { id: 'ol_21', era: 'bihar', title: 'चंपारण एवं राजकुमार शुक्ल', lines: ['1916 लखनऊ अधिवेशन में राजकुमार शुक्ल ने गांधीजी को चंपारण बुलाया।', '1917 के आंदोलन ने तिनकठिया (3/20 नील खेती) प्रथा को समाप्त किया।'] },
+      { id: 'ol_22', era: 'bihar', title: 'गोलघर (1786) एवं बिहार दिवस', lines: ['पटना का गोलघर 1786 में कैप्टन जॉन गार्स्टिन ने अनाज भंडारण के लिए बनवाया।', '22 मार्च 1912 को बिहार बंगाल से अलग होकर नया प्रांत बना।'] },
+      { id: 'ol_23', era: 'bihar', title: 'डॉ. राजेंद्र प्रसाद एवं श्रीबाबू', lines: ['देशरत्न डॉ. राजेंद्र प्रसाद (ज़ीरादेई, सीवान) भारत के प्रथम राष्ट्रपति थे।', 'बिहार केसरी डॉ. श्रीकृष्ण सिंह आज़ाद बिहार के प्रथम मुख्यमंत्री थे।'] },
+      { id: 'ol_24', era: 'bihar', title: 'जेपी एवं संपूर्ण क्रांति (1974)', lines: ['लोकनायक जयप्रकाश नारायण ने 5 जून 1974 को पटना गांधी मैदान से संपूर्ण क्रांति का नारा दिया।', 'सासाराम का शेरशाह सूरी मकबरा रोहतास ज़िले की शान है।'] }
     ]
   };
 
@@ -491,7 +490,7 @@
       history: HISTORY_PACK
     },
 
-    /** Multi-subject plugin hook: register Physics, Chemistry, Math, Bio, English, Hindi */
+    /** भविष्य में भौतिकी, रसायन, गणित, जीवविज्ञान, अंग्रेज़ी या हिंदी पैक जोड़ने का हुक */
     registerSubjectPack(pack) {
       if (!pack || !pack.id || !Array.isArray(pack.questions)) {
         console.warn('[ITIHAS_DATA] Invalid subject pack ignored:', pack);
@@ -506,70 +505,70 @@
     },
 
     difficulties: {
-      easy: { id: 'easy', label: 'Easy', time: 18, xpMult: 1.0, coinMult: 1.0, dmg: 22 },
-      pro: { id: 'pro', label: 'Pro', time: 12, xpMult: 1.25, coinMult: 1.2, dmg: 26 },
-      heroic: { id: 'heroic', label: 'Heroic', time: 8, xpMult: 1.5, coinMult: 1.4, dmg: 30 }
+      easy: { id: 'easy', label: 'आसान', time: 18, xpMult: 1.0, coinMult: 1.0, dmg: 22 },
+      pro: { id: 'pro', label: 'प्रो', time: 12, xpMult: 1.25, coinMult: 1.2, dmg: 26 },
+      heroic: { id: 'heroic', label: 'हीरोइक', time: 8, xpMult: 1.5, coinMult: 1.4, dmg: 30 }
     },
 
     ranks: [
-      { id: 'bronze', name: 'Bronze', minXp: 0, color: '#cd7f32', icon: '🥉' },
-      { id: 'silver', name: 'Silver', minXp: 300, color: '#cbd5e1', icon: '🥈' },
-      { id: 'gold', name: 'Gold', minXp: 800, color: '#f59e0b', icon: '🥇' },
-      { id: 'diamond', name: 'Diamond', minXp: 1500, color: '#06b6d4', icon: '💎' },
-      { id: 'heroic', name: 'Heroic', minXp: 2500, color: '#ef4444', icon: '🔥' },
-      { id: 'grandmaster', name: 'Grandmaster', minXp: 4000, color: '#facc15', icon: '👑' }
+      { id: 'bronze', name: 'ब्रॉन्ज़', minXp: 0, color: '#cd7f32', icon: '🥉' },
+      { id: 'silver', name: 'सिल्वर', minXp: 300, color: '#cbd5e1', icon: '🥈' },
+      { id: 'gold', name: 'गोल्ड', minXp: 800, color: '#f59e0b', icon: '🥇' },
+      { id: 'diamond', name: 'डायमंड', minXp: 1500, color: '#06b6d4', icon: '💎' },
+      { id: 'heroic', name: 'हीरोइक', minXp: 2500, color: '#ef4444', icon: '🔥' },
+      { id: 'grandmaster', name: 'ग्रैंडमास्टर', minXp: 4000, color: '#facc15', icon: '👑' }
     ],
 
     zones: [
-      { name: 'Magadh Perimeter', radius: 44, alive: 24 },
-      { name: 'Nalanda Ridge', radius: 37, alive: 18 },
-      { name: 'Sasaram Citadel', radius: 30, alive: 12 },
-      { name: 'Champaran Ridge', radius: 23, alive: 7 },
-      { name: 'Final Safe Zone', radius: 15, alive: 3 }
+      { name: 'मगध सीमा क्षेत्र', radius: 44, alive: 24 },
+      { name: 'नालंदा रिज', radius: 37, alive: 18 },
+      { name: 'सासाराम दुर्ग', radius: 30, alive: 12 },
+      { name: 'चंपारण सेक्टर', radius: 23, alive: 7 },
+      { name: 'अंतिम सेफ ज़ोन', radius: 15, alive: 3 }
     ],
 
     csShop: [
-      { id: 'vest', name: 'Lvl-2 Vest', cost: 40, desc: 'Agle wrong hit ka damage block', icon: '🛡️' },
-      { id: 'medkit', name: 'Medkit Pack', cost: 35, desc: '+40 HP instant heal', icon: '🩹' },
-      { id: 'scope', name: '50-50 Scope', cost: 30, desc: '+1 extra 50-50 lifeline', icon: '🎯' },
-      { id: 'chrono', name: 'Chrono +5s', cost: 45, desc: 'Agle round me +5s timer', icon: '⏱️' }
+      { id: 'vest', name: 'लेवल-2 वेस्ट', cost: 40, desc: 'अगले गलत उत्तर का डैमेज ब्लॉक', icon: '🛡️' },
+      { id: 'medkit', name: 'मेडकिट पैक', cost: 35, desc: '+40 HP तुरंत रिकवरी', icon: '🩹' },
+      { id: 'scope', name: '50-50 स्कोप', cost: 30, desc: '+1 अतिरिक्त 50-50 लाइफलाइन', icon: '🎯' },
+      { id: 'chrono', name: 'क्रोनो +5 सेकंड', cost: 45, desc: 'अगले राउंड में +5 सेकंड समय', icon: '⏱️' }
     ],
 
     commanders: {
-      all: { name: 'Chronos Vanguard', squad: 'All-Era Elite Squad', title: 'Zone Commander', badge: 'CV' },
-      ancient: { name: 'Rakshak Senapati', squad: 'Prachin Garrison', title: 'Fort Guardian', badge: 'RS' },
-      medieval: { name: 'Lohagarh Captain', squad: 'Iron Cavalry', title: 'Siege Commander', badge: 'LC' },
-      modern: { name: 'Viceroy Recon', squad: 'Imperial Unit 42', title: 'Sector Warden', badge: 'VR' },
-      bihar: { name: 'Magadh Sentinel', squad: 'Pataliputra Guard', title: 'Citadel Boss', badge: 'MS' },
-      revenge: { name: 'Shadow Recall', squad: 'Weak-Spot Squad', title: 'Revenge Target', badge: 'SR' }
+      all: { name: 'कालचक्र कमांडर', squad: 'ऑल-एरा एलीट स्क्वाड', title: 'ज़ोन कमांडर', badge: 'का' },
+      ancient: { name: 'रक्षक सेनापति', squad: 'प्राचीन दुर्ग दल', title: 'किला रक्षक', badge: 'र' },
+      medieval: { name: 'लोहागढ़ कप्तान', squad: 'अश्वारोही दस्ता', title: 'घेरा कमांडर', badge: 'लो' },
+      modern: { name: 'वायसराय रेकॉन', squad: 'इम्पीरियल यूनिट 42', title: 'सेक्टर वार्डन', badge: 'वा' },
+      bihar: { name: 'मगध प्रहरी', squad: 'पाटलिपुत्र रक्षक दल', title: 'दुर्ग प्रमुख', badge: 'म' },
+      revenge: { name: 'छाया प्रतिशोध', squad: 'कमज़ोर बिंदु स्क्वाड', title: 'रिवेंज टारगेट', badge: 'छा' }
     },
 
     killFeedLines: [
-      'Safe zone shrinking soon — stay sharp!',
-      'Rival squad down near Nalanda Ridge — 14 alive',
-      'Airdrop incoming on 3-streak!',
-      'Intel radar pinged high-value exam target',
-      'Enemy flank eliminated at Sasaram Sector',
-      'Zone velocity rising — fast headshot saves HP!',
-      'Supply crate spotted in Final Safe Zone'
+      'सेफ ज़ोन जल्द सिकुड़ने वाला है — सतर्क रहो!',
+      'नालंदा रिज के पास प्रतिद्वंद्वी दस्ता बाहर — 14 शेष',
+      '3-स्ट्रीक पर एयरड्रॉप बोनस सक्रिय होगा!',
+      'रडार पर उच्च-महत्व वाला परीक्षा प्रश्न लॉक हुआ',
+      'सासाराम सेक्टर में दुश्मन का मोर्चा साफ',
+      'ज़ोन की रफ़्तार बढ़ रही है — तेज़ हेडशॉट HP बचाता है!',
+      'अंतिम सेफ ज़ोन में सप्लाई क्रेट देखा गया'
     ],
 
     bountyPool: [
-      { id: 'b_headshot3', title: '3 Headshots maaro', metric: 'headshots', target: 3, rewardXp: 80, icon: '🎯' },
-      { id: 'b_drill5', title: '5 Training Drills karo', metric: 'drills', target: 5, rewardXp: 65, icon: '⚡' },
-      { id: 'b_win1', title: '1 Match jeeto (BR/CS)', metric: 'wins', target: 1, rewardXp: 100, icon: '🏆' },
-      { id: 'b_correct8', title: '8 Sawal sahi karo', metric: 'correct', target: 8, rewardXp: 75, icon: '✅' },
-      { id: 'b_note2', title: '2 Notes Vault me save karo', metric: 'notesSaved', target: 2, rewardXp: 60, icon: '📌' },
-      { id: 'b_streak3', title: '3-Streak combo banao', metric: 'maxStreak', target: 3, rewardXp: 85, icon: '🔥' }
+      { id: 'b_headshot3', title: '3 हेडशॉट मारो', metric: 'headshots', target: 3, rewardXp: 80, icon: '🎯' },
+      { id: 'b_drill5', title: '5 ट्रेनिंग ड्रिल पूरे करो', metric: 'drills', target: 5, rewardXp: 65, icon: '⚡' },
+      { id: 'b_win1', title: '1 मैच जीतो (BR/CS)', metric: 'wins', target: 1, rewardXp: 100, icon: '🏆' },
+      { id: 'b_correct8', title: '8 सवाल सही करो', metric: 'correct', target: 8, rewardXp: 75, icon: '✅' },
+      { id: 'b_note2', title: '2 नोट्स वॉल्ट में सेव करो', metric: 'notesSaved', target: 2, rewardXp: 60, icon: '📌' },
+      { id: 'b_streak3', title: '3-स्ट्रीक कॉम्बो बनाओ', metric: 'maxStreak', target: 3, rewardXp: 85, icon: '🔥' }
     ],
 
     achievements: [
-      { id: 'ach_first', title: 'First Blood', desc: 'Pehla sahi kill/answer score karo', icon: '🩸', check: s => s.kills >= 1 },
-      { id: 'ach_sniper', title: 'Sniper', desc: '5 Headshots poora karo', icon: '🎯', check: s => s.headshots >= 5 },
-      { id: 'ach_bihar', title: 'Bihar Champion', desc: 'Bihar era ke 6+ sawal master karo', icon: '🔥', check: s => (s.eraCorrectCounts.bihar || 0) >= 6 },
-      { id: 'ach_notes', title: 'Note Collector', desc: '10 Notes bookmark karo', icon: '📚', check: s => s.savedNotes.length >= 10 },
-      { id: 'ach_streak', title: 'Combo King', desc: '5 Best Streak hasil karo', icon: '⚡', check: s => s.bestStreak >= 5 },
-      { id: 'ach_revenge', title: 'Weakness Slayer', desc: '3 Revenge sawal clear karo', icon: '💀', check: s => s.revengeCleared >= 3 }
+      { id: 'ach_first', title: 'प्रथम प्रहार', desc: 'पहला सही उत्तर/किल स्कोर करो', icon: '🩸', check: s => s.kills >= 1 },
+      { id: 'ach_sniper', title: 'स्नाइपर', desc: '5 हेडशॉट पूरे करो', icon: '🎯', check: s => s.headshots >= 5 },
+      { id: 'ach_bihar', title: 'बिहार चैंपियन', desc: 'बिहार काल के 6+ सवाल सही करो', icon: '🔥', check: s => (s.eraCorrectCounts.bihar || 0) >= 6 },
+      { id: 'ach_notes', title: 'नोट संग्राहक', desc: '10 नोट्स बुकमार्क करो', icon: '📚', check: s => s.savedNotes.length >= 10 },
+      { id: 'ach_streak', title: 'कॉम्बो किंग', desc: '5 बेस्ट स्ट्रीक हासिल करो', icon: '⚡', check: s => s.bestStreak >= 5 },
+      { id: 'ach_revenge', title: 'कमज़ोरी विजेता', desc: '3 रिवेंज सवाल क्लियर करो', icon: '💀', check: s => s.revengeCleared >= 3 }
     ]
   };
 })();
