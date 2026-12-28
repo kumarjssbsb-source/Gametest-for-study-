@@ -1,5 +1,59 @@
 'use strict';
 
+/* ==================== MISSION INTROS & STORIES ==================== */
+const MISSION_INTROS = {
+  all: {
+    titleHi: 'ऑपरेशन: इतिहास संग्राम',
+    titleEn: 'Operation: Itihas Sangram',
+    purposeHi: 'भारत के हर बड़े साम्राज्य, युद्ध और क्रांति को सिर्फ़ रटना नहीं, बल्कि कहानी की तरह जीकर जीतना है।',
+    purposeEn: 'Live through India’s greatest empires, battles, and revolutions instead of just memorizing them.',
+    introHi: 'स्वागत है, योद्धा। आज तुम किसी आम खेल में नहीं, बल्कि इतिहास अरीना में कदम रखने जा रहे हो। हर सही जवाब तुम्हें मैदान में ज़िंदा रखेगा, और हर ग़लत फ़ैसला तुम्हारी शील्ड कम करेगा।',
+    introEn: 'Welcome, warrior. Today you step into Itihas Arena. Every right answer keeps you standing, and every wrong move drops your shield.',
+    storyHi: 'हज़ारों साल पहले, सिंधु नदी के किनारे मोहनजोदड़ो और हड़प्पा की उन्नत सभ्यता बसी थी। फिर मगध की धरती से चंद्रगुप्त मौर्य ने चाणक्य के साथ मिलकर मौर्य साम्राज्य खड़ा किया। 261 ईसा पूर्व के कलिंग युद्ध ने सम्राट अशोक का मन बदल दिया। समय आगे बढ़ा—पानीपत और हल्दीघाटी के मैदान गूँजे, और बिहार के वीर कुँवर सिंह ने 1857 में अंग्रेजों को चुनौती दी। 1917 के चंपारण सत्याग्रह से आज़ादी की नई लौ जली, और 1950 में हमारा संविधान लागू हुआ। आज हर तारीख़ और हर नाम तुम्हारा सबसे बड़ा हथियार है।',
+    storyEn: 'Thousands of years ago, Mohenjo-daro and Harappa thrived beside the Indus. Later, Chandragupta Maurya and Chanakya built the Maurya Empire from Magadha. The Kalinga War of 261 BCE transformed Ashoka forever. Centuries passed through Panipat and Haldighati, then Veer Kunwar Singh roared in 1857 Bihar. From Champaran 1917 to the Constitution of 1950, every date and name is your sharpest weapon today.'
+  },
+  ancient: {
+    titleHi: 'ऑपरेशन: प्राचीन विरासत',
+    titleEn: 'Operation: Ancient Legacy',
+    purposeHi: 'सिंधु घाटी से मौर्य और गुप्त काल तक भारत की प्राचीन नींव को पक्का करना।',
+    purposeEn: 'Master India’s ancient foundations from the Indus Valley to the Maurya and Gupta eras.',
+    introHi: 'योद्धा, तुम्हें समय के पहिए को हज़ारों साल पीछे घुमाना है। आज की जंग उन शहरों और साम्राज्यों पर है जहाँ से दुनिया ने सभ्यता सीखी।',
+    introEn: 'Warrior, turn the wheel of time back millennia. Today’s mission covers the empires that taught the world civilization.',
+    storyHi: 'सिंधु नदी के किनारे पक्की ईंटों से बने मोहनजोदड़ो में विशाल स्नानागार मिला। इसके बाद मगध में चंद्रगुप्त मौर्य ने चाणक्य के अर्थशास्त्र की नीति से अखंड साम्राज्य बनाया। सम्राट अशोक ने 261 ईसा पूर्व में कलिंग युद्ध के बाद शांति और धम्म का मार्ग चुना। बोधगया में बुद्ध को ज्ञान मिला और सारनाथ में पहला उपदेश दिया गया। फिर बिहार की भूमि पर कुमारगुप्त प्रथम ने नालंदा विश्वविद्यालय जैसा विश्वगुरु केंद्र स्थापित किया।',
+    storyEn: 'Along the Indus stood Mohenjo-daro with its Great Bath. Chandragupta Maurya later forged a vast empire using Chanakya’s Arthashastra. After Kalinga in 261 BCE, Ashoka embraced peace and Dhamma. Buddha taught his first sermon at Sarnath, and Kumaragupta I founded Nalanda University in Bihar.'
+  },
+  medieval: {
+    titleHi: 'ऑपरेशन: मध्यकालीन रणभूमि',
+    titleEn: 'Operation: Medieval Battlefield',
+    purposeHi: 'तराइन, पानीपत, हल्दीघाटी और मराठा साम्राज्य के निर्णायक युद्धों की सटीक पकड़ बनाना।',
+    purposeEn: 'Lock down the decisive battles of Tarain, Panipat, Haldighati, and the Maratha Empire.',
+    introHi: 'आज के मिशन में तलवारें और रणनीतियाँ आमने-सामने हैं। सिर्फ़ वही योद्धा जीतेगा जिसे युद्ध के साल और नायकों के नाम साफ़ याद हों।',
+    introEn: 'Today’s mission puts steel and strategy head-to-head. Only those who know every year and commander will survive.',
+    storyHi: '1191 में तराइन के प्रथम युद्ध में पृथ्वीराज चौहान ने मोहम्मद गोरी को हराया। 1526 में पानीपत के पहले युद्ध में बाबर ने तोपखाने से इब्राहिम लोदी को परास्त कर मुगल वंश की नींव रखी। बिहार के सासाराम में शेरशाह सूरी का झील वाला मकबरा आज भी उनकी ताकत याद दिलाता है। 1576 में हल्दीघाटी में महाराणा प्रताप डटे रहे, 1674 में रायगढ़ पर शिवाजी महाराज का राज्याभिषेक हुआ, और 1761 में पानीपत का तीसरा युद्ध मराठों और अहमद शाह अब्दाली के बीच लड़ा गया।',
+    storyEn: 'In 1191, Prithviraj Chauhan defeated Ghori at Tarain. In 1526, Babur won Panipat using artillery. Sher Shah Suri left his iconic lake tomb in Sasaram, Bihar. Maharana Pratap fought at Haldighati in 1576, Shivaji was crowned at Raigad in 1674, and the Third Battle of Panipat shook India in 1761.'
+  },
+  modern: {
+    titleHi: 'ऑपरेशन: आज़ादी की मशाल',
+    titleEn: 'Operation: Torch of Freedom',
+    purposeHi: '1757 प्लासी से 1950 संविधान तक के स्वतंत्रता संग्राम को बिना चूके याद रखना।',
+    purposeEn: 'Master every turning point from Plassey 1757 to the Indian Constitution of 1950.',
+    introHi: 'यह मिशन आज़ादी की सबसे निर्णायक लड़ाई का है। हर सवाल एक आंदोलन है, हर सही जवाब देश के इतिहास को सलाम है।',
+    introEn: 'This mission covers the decisive struggle for freedom. Every question is a movement; every hit honors history.',
+    storyHi: '1757 में प्लासी और 1764 में बक्सर के युद्ध से ब्रिटिश सत्ता भारत में जमी। 1885 में बॉम्बे में भारतीय राष्ट्रीय कांग्रेस की स्थापना हुई। 1905 में लॉर्ड कर्ज़न के बंगाल विभाजन ने स्वदेशी आंदोलन को जन्म दिया। 1917 में चंपारण सत्याग्रह, 1919 में जलियाँवाला बाग, 1930 का दांडी मार्च, 1942 का भारत छोड़ो आंदोलन और 1943 में नेताजी सुभाष चंद्र बोस की आज़ाद हिंद फ़ौज ने आज़ादी का रास्ता साफ़ किया। आख़िरकार डॉ. आंबेडकर के नेतृत्व में बना संविधान 26 जनवरी 1950 को लागू हुआ।',
+    storyEn: 'Plassey (1757) and Buxar (1764) opened British dominance. INC formed in 1885, and the 1905 Bengal Partition sparked Swadeshi. Champaran 1917, Jallianwala 1919, Dandi March 1930, Quit India 1942, and Netaji’s INA 1943 drove India to freedom, crowned by the Constitution in 1950.'
+  },
+  bihar: {
+    titleHi: 'ऑपरेशन: बिहार गौरव',
+    titleEn: 'Operation: Bihar Gaurav',
+    purposeHi: 'बिहार के इतिहास, नालंदा, सासाराम, बक्सर, 1857 और चंपारण के सुपर-इम्पॉर्टेंट प्रश्न पक्के करना।',
+    purposeEn: 'Nail the highest-scoring Bihar history questions from Mauryas to India’s first President.',
+    introHi: 'यह ख़ास मिशन बिहार की ऐतिहासिक धरती के नाम है। यहाँ से हर बोर्ड और कॉम्पिटिटिव परीक्षा में सबसे ज़्यादा सवाल आते हैं।',
+    introEn: 'This special mission honors Bihar’s historic soil—a goldmine for every board and competitive exam.',
+    storyHi: 'पाटलिपुत्र से चंद्रगुप्त मौर्य ने भारत का पहला विशाल साम्राज्य चलाया। गुप्त काल में कुमारगुप्त प्रथम ने नालंदा विश्वविद्यालय की नींव रखी। मध्यकाल में शेरशाह सूरी ने सासाराम को अपनी राजधानी और रुपया मुद्रा की पहचान दी। 1764 के बक्सर युद्ध ने इतिहास बदला, तो 1857 में जगदीशपुर के वीर कुँवर सिंह ने अस्सी वर्ष की आयु में अंग्रेज़ों को पस्त किया। 1917 में चंपारण से गांधीजी का पहला सत्याग्रह जीता गया, और जीरादेई के डॉ. राजेंद्र प्रसाद स्वतंत्र भारत के प्रथम राष्ट्रपति बने।',
+    storyEn: 'From Pataliputra, Chandragupta Maurya ruled India. Kumaragupta I founded Nalanda. Sher Shah Suri left his legacy in Sasaram. Buxar 1764 shifted history, Veer Kunwar Singh fought at 80 in 1857, Champaran 1917 launched Gandhi’s first Satyagraha, and Ziradei’s Dr. Rajendra Prasad became India’s first President.'
+  }
+};
+
 /* ==================== BHARAT HISTORY DATA (24 ITEMS) ==================== */
 const HISTORY_DATA = [
   { id:'h01', era:'ancient', tags:['ancient'], topic:'Indus Valley • 1922',
@@ -173,22 +227,15 @@ const HISTORY_DATA = [
 ];
 
 const ZONES_BR = ['Zone 1: Indus Valley', 'Zone 2: Magadha Fort', 'Zone 3: 1857 Ridge', 'Zone 4: Final Citadel'];
-
 const CS_SHOP_ITEMS = [
   { id:'vest', name:'Lvl-2 Vest', cost:200, desc:'Blocks 1 wrong hit in CS!' },
   { id:'medkit', name:'Medkit Pack', cost:150, desc:'Restores +60 HP instantly.' },
   { id:'scope', name:'50-50 Scope', cost:180, desc:'+1 extra option eliminator.' },
   { id:'chrono', name:'Chrono +5s', cost:160, desc:'+5 sec timer next round.' }
 ];
-
 const RANKS = [
-  { min:0, name:'Bronze' },
-  { min:250, name:'Silver' },
-  { min:600, name:'Gold' },
-  { min:1100, name:'Diamond' },
-  { min:1800, name:'Heroic' },
-  { min:2600, name:'Grandmaster' }
+  { min:0, name:'Bronze' }, { min:250, name:'Silver' }, { min:600, name:'Gold' },
+  { min:1100, name:'Diamond' }, { min:1800, name:'Heroic' }, { min:2600, name:'Grandmaster' }
 ];
-
 const DIFF_TIMES = { easy:18, pro:12, heroic:8 };
 const STORAGE_KEY = 'itihas_arena_v2';
